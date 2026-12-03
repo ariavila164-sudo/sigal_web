@@ -1,0 +1,433 @@
+.s-horarios .page-root,
+.s-horarios.page-root {
+  background-color: #060b22;
+  font-family: "Segoe UI", "Century Gothic", sans-serif;
+}
+
+.s-horarios .card,
+.s-horarios.card {
+  background-color: rgba(15,22,50,0.75);
+  border-radius: 14px;
+  border-color: rgba(79,195,255,0.55);
+  border-style: solid;
+  border-width: 1px;
+  padding: 16px;
+  filter: drop-shadow(0px 0px 11px rgba(79,195,255,0.35));
+}
+
+.s-horarios .field-label,
+.s-horarios.field-label {
+  color: #9db4d1;
+  font-size: 10.5px;
+  font-weight: bold;
+}
+
+.s-horarios .input-combo,
+.s-horarios.input-combo {
+  background-color: #0d1526;
+  border-radius: 8px;
+  border-color: rgba(79,195,255,0.20);
+  border-style: solid;
+  border-width: 1px;
+  /* [fx] -fx-mark-color: #4fc3ff */
+  min-height: 38px;
+}
+
+.s-horarios .input-combo:focus,
+.s-horarios.input-combo:focus,
+.s-horarios .input-combo.is-showing,
+.s-horarios.input-combo.is-showing {
+  border-color: #4fc3ff;
+  border-style: solid;
+}
+
+.s-horarios .input-date,
+.s-horarios.input-date {
+  background-color: #0d1526;
+  border-radius: 8px;
+  border-color: rgba(79,195,255,0.20);
+  border-style: solid;
+  border-width: 1px;
+  min-height: 38px;
+}
+
+.s-horarios .input-date .fx-textfield,
+.s-horarios.input-date .fx-textfield {
+  background-color: transparent;
+  color: #e6eefc;
+  font-size: 11.5px;
+}
+
+.s-horarios .view-toggle-group,
+.s-horarios.view-toggle-group {
+  background-color: #0d1526;
+  border-radius: 8px;
+  border-color: rgba(79,195,255,0.20);
+  border-style: solid;
+  border-width: 1px;
+  padding: 3px;
+}
+
+.s-horarios .view-toggle-btn,
+.s-horarios.view-toggle-btn {
+  background-color: transparent;
+  color: #9db4d1;
+  font-size: 11.5px;
+  font-weight: bold;
+  border-radius: 6px;
+  padding: 7px 13px 7px 13px;
+  cursor: pointer;
+}
+
+.s-horarios .view-toggle-btn.is-selected,
+.s-horarios.view-toggle-btn.is-selected {
+  background-image: linear-gradient(to right, #1f6fd6, #4fc3ff);
+  color: white;
+}
+
+.s-horarios .btn-primary,
+.s-horarios.btn-primary {
+  background-image: linear-gradient(to right, #1f6fd6, #4fc3ff);
+  border-radius: 8px;
+  color: white;
+  font-size: 12.5px;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 10px 18px 10px 18px;
+  filter: drop-shadow(0px 4px 9px rgba(79,195,255,0.45));
+}
+
+.s-horarios .btn-primary:hover,
+.s-horarios.btn-primary:hover {
+  background-image: linear-gradient(to right, #2a7ee6, #66cdff);
+}
+
+.s-horarios .btn-primary:active,
+.s-horarios.btn-primary:active {
+  background-image: linear-gradient(to right, #1a5cb8, #3aa8e6);
+}
+
+.s-horarios .btn-secondary,
+.s-horarios.btn-secondary {
+  background-color: transparent;
+  border-radius: 8px;
+  border-color: rgba(157,180,209,0.35);
+  border-style: solid;
+  border-width: 1px;
+  color: #9db4d1;
+  font-size: 12.5px;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 10px 16px 10px 16px;
+}
+
+.s-horarios .btn-secondary:hover,
+.s-horarios.btn-secondary:hover {
+  background-color: rgba(157,180,209,0.08);
+}
+
+.s-horarios .legend-title,
+.s-horarios.legend-title {
+  color: #9db4d1;
+  font-size: 12.5px;
+  font-weight: bold;
+}
+
+.s-horarios .legend-text,
+.s-horarios.legend-text {
+  color: #9db4d1;
+  font-size: 12px;
+}
+
+.s-horarios .grid-scroll,
+.s-horarios.grid-scroll {
+  background-color: transparent;
+  /* -fx-background: transparent */
+}
+
+.s-horarios .horario-grid,
+.s-horarios.horario-grid {
+  background-color: transparent;
+}
+
+.s-horarios .grid-header-cell,
+.s-horarios.grid-header-cell {
+  background-color: #0a1120;
+  color: #4fc3ff;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 12px 8px 12px 8px;
+  border-color: transparent transparent rgba(79,195,255,0.12) transparent;
+  border-style: solid;
+  border-width: 0 0 1px 0;
+}
+
+.s-horarios .grid-hora-cell,
+.s-horarios.grid-hora-cell {
+  background-color: #0d1526;
+  color: #9db4d1;
+  font-size: 11.5px;
+  font-weight: bold;
+  padding: 10px 10px 10px 12px;
+  border-color: transparent rgba(79,195,255,0.08) rgba(79,195,255,0.08) transparent;
+  border-style: solid;
+  border-width: 0 1px 1px 0;
+}
+
+.s-horarios .grid-cell,
+.s-horarios.grid-cell {
+  border-color: transparent rgba(79,195,255,0.08) rgba(79,195,255,0.08) transparent;
+  border-style: solid;
+  border-width: 0 1px 1px 0;
+  cursor: pointer;
+}
+
+.s-horarios .cell-estado-text,
+.s-horarios.cell-estado-text {
+  font-size: 11.5px;
+  font-weight: bold;
+}
+
+.s-horarios .cell-detalle-text,
+.s-horarios.cell-detalle-text {
+  font-size: 10px;
+  text-align: center;
+}
+
+.s-horarios .cell-libre,
+.s-horarios.cell-libre {
+  background-color: rgba(34,197,94,0.08);
+}
+
+.s-horarios .cell-libre .cell-estado-text,
+.s-horarios.cell-libre .cell-estado-text {
+  color: #4ade80;
+}
+
+.s-horarios .cell-libre:hover,
+.s-horarios.cell-libre:hover {
+  background-color: rgba(34,197,94,0.18);
+}
+
+.s-horarios .cell-asignado,
+.s-horarios.cell-asignado {
+  background-color: rgba(79,195,255,0.14);
+}
+
+.s-horarios .cell-asignado .cell-estado-text,
+.s-horarios.cell-asignado .cell-estado-text {
+  color: #4fc3ff;
+}
+
+.s-horarios .cell-asignado .cell-detalle-text,
+.s-horarios.cell-asignado .cell-detalle-text {
+  color: #cfe0f5;
+}
+
+.s-horarios .cell-asignado:hover,
+.s-horarios.cell-asignado:hover {
+  background-color: rgba(79,195,255,0.24);
+}
+
+.s-horarios .cell-ocupado,
+.s-horarios.cell-ocupado {
+  background-color: rgba(245,158,11,0.14);
+}
+
+.s-horarios .cell-ocupado .cell-estado-text,
+.s-horarios.cell-ocupado .cell-estado-text {
+  color: #f59e0b;
+}
+
+.s-horarios .cell-ocupado .cell-detalle-text,
+.s-horarios.cell-ocupado .cell-detalle-text {
+  color: #cfe0f5;
+}
+
+.s-horarios .cell-ocupado:hover,
+.s-horarios.cell-ocupado:hover {
+  background-color: rgba(245,158,11,0.24);
+}
+
+.s-horarios .divisor-vespertino,
+.s-horarios.divisor-vespertino {
+  background-color: #0a1120;
+  color: #4fc3ff;
+  font-size: 12.5px;
+  font-weight: bold;
+  --h: center;
+  --v: center;
+  padding: 8px;
+  border-color: transparent transparent rgba(79,195,255,0.12) transparent;
+  border-style: solid;
+  border-width: 0 0 1px 0;
+}
+
+.s-horarios .empty-icon,
+.s-horarios.empty-icon {
+  font-size: 34px;
+}
+
+.s-horarios .empty-title,
+.s-horarios.empty-title {
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.s-horarios .empty-text,
+.s-horarios.empty-text {
+  color: #7c8bb5;
+  font-size: 12.5px;
+}
+
+.s-horarios .footer-icon,
+.s-horarios.footer-icon {
+  color: #4fc3ff;
+  font-size: 12px;
+}
+
+.s-horarios .footer-text,
+.s-horarios.footer-text {
+  color: #7c8bb5;
+  font-size: 11.5px;
+}
+
+.s-horarios .dialog-asignacion,
+.s-horarios.dialog-asignacion {
+  background-color: #0a1120;
+}
+
+.s-horarios .dialog-asignacion .fx-label,
+.s-horarios.dialog-asignacion .fx-label {
+  color: #cfe0f5;
+}
+
+.s-horarios .dialog-asignacion .header-panel,
+.s-horarios.dialog-asignacion .header-panel {
+  background-color: #0a1120;
+}
+
+.s-horarios .dialog-asignacion .header-panel .fx-label,
+.s-horarios.dialog-asignacion .header-panel .fx-label {
+  color: white;
+}
+
+.s-horarios .dialog-asignacion .fx-textfield,
+.s-horarios.dialog-asignacion .fx-textfield,
+.s-horarios .dialog-asignacion .fx-combo,
+.s-horarios.dialog-asignacion .fx-combo {
+  background-color: #0d1526;
+  color: #e6eefc;
+  border-radius: 7px;
+  border-color: rgba(79,195,255,0.20);
+  border-style: solid;
+  border-width: 1px;
+}
+
+.s-horarios .dialog-asignacion .button-bar,
+.s-horarios.dialog-asignacion .button-bar {
+  background-color: #0a1120;
+}
+
+.s-horarios .dialog-asignacion .button-bar .fx-button,
+.s-horarios.dialog-asignacion .button-bar .fx-button {
+  background-color: transparent;
+  border-radius: 8px;
+  border-color: rgba(157,180,209,0.35);
+  border-style: solid;
+  border-width: 1px;
+  color: #9db4d1;
+  font-size: 12.5px;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 8px 16px 8px 16px;
+}
+
+.s-horarios .dialog-asignacion .button-bar .fx-button:hover,
+.s-horarios.dialog-asignacion .button-bar .fx-button:hover {
+  background-color: rgba(157,180,209,0.08);
+}
+
+.s-horarios .dialog-asignacion .button-bar .fx-button.is-default,
+.s-horarios.dialog-asignacion .button-bar .fx-button.is-default {
+  background-image: linear-gradient(to right, #1f6fd6, #4fc3ff);
+  border-width: 0;
+  color: white;
+  filter: drop-shadow(0px 3px 7px rgba(79,195,255,0.45));
+}
+
+.s-horarios .dialog-asignacion .button-bar .fx-button.is-default:hover,
+.s-horarios.dialog-asignacion .button-bar .fx-button.is-default:hover {
+  background-image: linear-gradient(to right, #2a7ee6, #66cdff);
+}
+
+.s-horarios .dialog-asignacion .dialog-link,
+.s-horarios.dialog-asignacion .dialog-link {
+  color: #4fc3ff;
+  font-size: 11.5px;
+  font-weight: bold;
+  text-decoration: none;
+  border-color: transparent;
+  border-style: solid;
+  border-width: 1px;
+  padding: 4px 16px 10px 16px;
+}
+
+.s-horarios .dialog-asignacion .dialog-link:hover,
+.s-horarios.dialog-asignacion .dialog-link:hover {
+  color: #8fe0ff;
+  text-decoration: underline;
+}
+
+/* ===== [UNMAPPED] reglas de nodos internos de JavaFX (no existen en HTML); revisar a mano ===== 
+.input-combo .list-cell {
+  -fx-background-color: transparent;
+  -fx-text-fill: #e6eefc;
+  -fx-font-size: 11.5px;
+  -fx-padding: 6 0 6 10;
+}
+
+.input-combo .arrow-button {
+  -fx-background-color: transparent;
+}
+
+.input-combo .arrow {
+  -fx-background-color: #4fc3ff;
+}
+
+.input-combo .list-view {
+  -fx-background-color: #0d1526;
+  -fx-border-color: rgba(79,195,255,0.25);
+  -fx-border-radius: 8;
+  -fx-background-radius: 8;
+}
+
+.input-combo .list-cell:filled:hover {
+  -fx-background-color: rgba(79,195,255,0.15);
+}
+
+.input-combo .list-cell:filled:selected {
+  -fx-background-color: rgba(79,195,255,0.25);
+}
+
+.input-date .arrow-button {
+  -fx-background-color: transparent;
+}
+
+.input-date .arrow-button .arrow {
+  -fx-background-color: #4fc3ff;
+}
+
+.grid-scroll > .viewport {
+  -fx-background-color: transparent;
+}
+
+.grid-scroll .scroll-bar:vertical,.grid-scroll .scroll-bar:horizontal {
+  -fx-background-color: transparent;
+}
+
+.dialog-asignacion .content {
+  -fx-background-color: #0a1120;
+}
+*/

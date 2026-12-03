@@ -1,0 +1,315 @@
+.c-styles_ajustes .ajustes-content,
+.c-styles_ajustes .acerca-content,
+.c-styles_ajustes .app-content {
+  font-family: "Segoe UI", "Century Gothic", sans-serif, "Segoe UI", system-ui, sans-serif !important;
+}
+
+.c-styles_ajustes .header-icon-box {
+  border-radius: 14px !important;
+  min-width: 52px !important;
+  min-height: 52px !important;
+  max-width: 52px !important;
+  max-height: 52px !important;
+}
+
+.c-styles_ajustes .header-icon {
+  font-size: 22px !important;
+}
+
+.c-styles_ajustes .page-title {
+  font-size: 26px !important;
+  font-weight: bold !important;
+}
+
+.c-styles_ajustes .page-subtitle {
+  font-size: 12.5px !important;
+}
+
+.c-styles_ajustes .card {
+  border-radius: 14px !important;
+  padding: 20px !important;
+}
+
+.c-styles_ajustes .card-icon {
+  font-size: 18px !important;
+}
+
+.c-styles_ajustes .card-title {
+  font-size: 15px !important;
+  font-weight: bold !important;
+}
+
+.c-styles_ajustes .card-subtitle {
+  font-size: 11px !important;
+  white-space: normal !important;
+  line-height: 1.35;
+}
+
+.c-styles_ajustes .avatar-circle {
+  stroke-width: 1.5 !important;
+}
+
+.c-styles_ajustes .avatar-icon {
+  font-size: 28px !important;
+}
+
+.c-styles_ajustes .field-label {
+  font-size: 10.5px !important;
+  font-weight: bold !important;
+}
+
+.c-styles_ajustes .field-value {
+  font-size: 13.5px !important;
+}
+
+.c-styles_ajustes .link-button {
+  border-radius: 10px !important;
+  font-size: 12.5px !important;
+  padding: 12px 14px 12px 14px !important;
+  cursor: pointer !important;
+}
+
+.c-styles_ajustes .link-button.fx-hbox {
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.c-styles_ajustes .link-button.fx-vbox {
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.c-styles_ajustes .link-button.fx-stack {
+  justify-items: start;
+  align-items: center;
+}
+
+.c-styles_ajustes .link-button.fx-labeled {
+  justify-content: flex-start;
+  align-items: center;
+  text-align: left;
+}
+
+.c-styles_ajustes .notif-row {
+  border-radius: 10px !important;
+  padding: 12px !important;
+}
+
+.c-styles_ajustes .notif-row.fx-hbox {
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.c-styles_ajustes .notif-row.fx-vbox {
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.c-styles_ajustes .notif-row.fx-stack {
+  justify-items: start;
+  align-items: center;
+}
+
+.c-styles_ajustes .notif-row.fx-labeled {
+  justify-content: flex-start;
+  align-items: center;
+  text-align: left;
+}
+
+.c-styles_ajustes .notif-icon-blue,
+.c-styles_ajustes .notif-icon-orange,
+.c-styles_ajustes .notif-icon-green {
+  border-radius: 8px !important;
+  font-size: 16px !important;
+  padding: 6px !important;
+}
+
+.c-styles_ajustes .notif-title {
+  font-size: 12.5px !important;
+  font-weight: bold !important;
+}
+
+.c-styles_ajustes .notif-desc {
+  font-size: 10.5px !important;
+}
+
+.c-styles_ajustes .notif-status,
+.c-styles_ajustes .notif-status-off {
+  font-size: 9.5px !important;
+  font-weight: bold !important;
+}
+
+.c-styles_ajustes .switch {
+  border-radius: 20px !important;
+  color: transparent !important;
+  min-width: 46px !important;
+  min-height: 24px !important;
+  max-width: 46px !important;
+  max-height: 24px !important;
+  width: 46px !important;
+  height: 24px !important;
+  cursor: pointer !important;
+}
+
+.c-styles_ajustes .info-box {
+  border-radius: 10px !important;
+  padding: 12px !important;
+}
+
+.c-styles_ajustes .info-text {
+  font-size: 10.5px !important;
+}
+
+.c-styles_ajustes .theme-card {
+  border-radius: 12px !important;
+  padding: 18px !important;
+  cursor: pointer !important;
+}
+
+.c-styles_ajustes .theme-card-selected {
+  border-radius: 12px !important;
+  padding: 18px !important;
+  cursor: pointer !important;
+}
+
+/* Las tres tarjetas deben compartir el ancho disponible sin desbordar el panel. */
+.c-styles_ajustes .Lajustes_17 > .card {
+  min-width: 0;
+}
+
+.c-styles_ajustes .Lajustes_16,
+.c-styles_ajustes .theme-card,
+.c-styles_ajustes .theme-card-selected {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.c-styles_ajustes .theme-label {
+  white-space: normal;
+  line-height: 1.25;
+}
+
+.c-styles_ajustes .theme-icon {
+  font-size: 22px !important;
+}
+
+.c-styles_ajustes .theme-label {
+  font-size: 12px !important;
+  font-weight: bold !important;
+}
+
+.c-styles_ajustes .save-bar {
+  border-radius: 14px !important;
+  padding: 18px 22px 18px 22px !important;
+}
+
+.c-styles_ajustes .save-icon {
+  font-size: 20px !important;
+}
+
+.c-styles_ajustes .save-title {
+  font-size: 13.5px !important;
+  font-weight: bold !important;
+}
+
+.c-styles_ajustes .save-subtitle {
+  font-size: 10.5px !important;
+}
+
+.c-styles_ajustes .btn-guardar {
+  border-radius: 10px !important;
+  color: white !important;
+  font-size: 12.5px !important;
+  font-weight: bold !important;
+  padding: 12px 22px 12px 22px !important;
+  cursor: pointer !important;
+}
+
+.c-styles_ajustes .btn-guardar:hover {
+  transform: scale(1.02, 1.02);
+}
+
+.c-styles_ajustes .brand-title {
+  font-size: 30px !important;
+  font-weight: bold !important;
+}
+
+.c-styles_ajustes .brand-subtitle {
+  font-size: 13px !important;
+}
+
+.c-styles_ajustes .divider {
+  border-radius: 4px !important;
+}
+
+.c-styles_ajustes .brand-desc {
+  font-size: 12.5px !important;
+}
+
+.c-styles_ajustes .info-row {
+  padding: 14px 4px 14px 4px !important;
+}
+
+.c-styles_ajustes .info-row.fx-hbox {
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+.c-styles_ajustes .info-row.fx-vbox {
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+.c-styles_ajustes .info-row.fx-stack {
+  justify-items: start;
+  align-items: start;
+}
+
+.c-styles_ajustes .info-row.fx-labeled {
+  justify-content: flex-start;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.c-styles_ajustes .info-divider {
+  min-height: 1px !important;
+  max-height: 1px !important;
+}
+
+.c-styles_ajustes .info-icon-box {
+  border-radius: 10px !important;
+  min-width: 40px !important;
+  min-height: 40px !important;
+  max-width: 40px !important;
+  max-height: 40px !important;
+}
+
+.c-styles_ajustes .info-icon {
+  font-size: 16px !important;
+}
+
+.c-styles_ajustes .info-title {
+  font-size: 13.5px !important;
+  font-weight: bold !important;
+}
+
+.c-styles_ajustes .team-member,
+.c-styles_ajustes .team-group-label,
+.c-styles_ajustes .team-group-value {
+  font-size: 12px !important;
+}
+
+.c-styles_ajustes .team-group-value {
+  font-weight: bold !important;
+}
+
+.c-styles_ajustes .footer-text {
+  font-size: 10.5px !important;
+}
+
+.c-styles_ajustes .scroll-pane,
+.c-styles_ajustes .scroll-pane .viewport,
+.c-styles_ajustes .scroll-pane > .viewport {
+  background: transparent;
+}

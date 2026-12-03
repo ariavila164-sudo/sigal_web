@@ -1,0 +1,304 @@
+.s-ajustes .ajustes-content,
+.s-ajustes.ajustes-content,
+.s-ajustes .acerca-content,
+.s-ajustes.acerca-content,
+.s-ajustes .app-content,
+.s-ajustes.app-content {
+  font-family: "Segoe UI", "Century Gothic", sans-serif !important;
+}
+
+.s-ajustes .header-icon-box,
+.s-ajustes.header-icon-box {
+  border-radius: 14px !important;
+  min-width: 52px !important;
+  min-height: 52px !important;
+  max-width: 52px !important;
+  max-height: 52px !important;
+}
+
+.s-ajustes .header-icon,
+.s-ajustes.header-icon {
+  font-size: 22px !important;
+}
+
+.s-ajustes .page-title,
+.s-ajustes.page-title {
+  font-size: 26px !important;
+  font-weight: bold !important;
+}
+
+.s-ajustes .page-subtitle,
+.s-ajustes.page-subtitle {
+  font-size: 12.5px !important;
+}
+
+.s-ajustes .card,
+.s-ajustes.card {
+  border-radius: 14px !important;
+  border-width: 1px !important;
+  padding: 20px !important;
+}
+
+.s-ajustes .card-icon,
+.s-ajustes.card-icon {
+  font-size: 18px !important;
+}
+
+.s-ajustes .card-title,
+.s-ajustes.card-title {
+  font-size: 15px !important;
+  font-weight: bold !important;
+}
+
+.s-ajustes .card-subtitle,
+.s-ajustes.card-subtitle {
+  font-size: 11px !important;
+}
+
+.s-ajustes .avatar-circle,
+.s-ajustes.avatar-circle {
+  stroke-width: 1.5 !important;
+}
+
+.s-ajustes .avatar-icon,
+.s-ajustes.avatar-icon {
+  font-size: 28px !important;
+}
+
+.s-ajustes .field-label,
+.s-ajustes.field-label {
+  font-size: 10.5px !important;
+  font-weight: bold !important;
+}
+
+.s-ajustes .field-value,
+.s-ajustes.field-value {
+  font-size: 13.5px !important;
+}
+
+.s-ajustes .link-button,
+.s-ajustes.link-button {
+  font-size: 12.5px !important;
+  --h: flex-start !important;
+  --v: center !important;
+  padding: 12px 14px 12px 14px !important;
+  border-radius: 10px !important;
+  cursor: pointer !important;
+}
+
+.s-ajustes .notif-row,
+.s-ajustes.notif-row {
+  border-radius: 10px !important;
+  padding: 12px !important;
+  --h: flex-start !important;
+  --v: center !important;
+}
+
+.s-ajustes .notif-icon-blue,
+.s-ajustes.notif-icon-blue,
+.s-ajustes .notif-icon-orange,
+.s-ajustes.notif-icon-orange,
+.s-ajustes .notif-icon-green,
+.s-ajustes.notif-icon-green {
+  font-size: 16px !important;
+  border-radius: 8px !important;
+  padding: 6px !important;
+}
+
+.s-ajustes .notif-title,
+.s-ajustes.notif-title {
+  font-size: 12.5px !important;
+  font-weight: bold !important;
+}
+
+.s-ajustes .notif-desc,
+.s-ajustes.notif-desc {
+  font-size: 10.5px !important;
+}
+
+.s-ajustes .notif-status,
+.s-ajustes.notif-status,
+.s-ajustes .notif-status-off,
+.s-ajustes.notif-status-off {
+  font-size: 9.5px !important;
+  font-weight: bold !important;
+}
+
+.s-ajustes .switch,
+.s-ajustes.switch {
+  border-radius: 20px 18px !important;
+  /* [fx] -fx-background-insets: 0, 3 25 3 3 !important */
+  color: transparent !important;
+  min-width: 46px !important;
+  width: 46px !important;
+  max-width: 46px !important;
+  min-height: 24px !important;
+  height: 24px !important;
+  max-height: 24px !important;
+  cursor: pointer !important;
+}
+
+.s-ajustes .switch.is-selected,
+.s-ajustes.switch.is-selected {
+  /* [fx] -fx-background-insets: 0, 3 3 3 25 !important */
+}
+
+.s-ajustes .info-box,
+.s-ajustes.info-box {
+  border-radius: 10px !important;
+  padding: 12px !important;
+}
+
+.s-ajustes .info-text,
+.s-ajustes.info-text {
+  font-size: 10.5px !important;
+}
+
+.s-ajustes .theme-card,
+.s-ajustes.theme-card {
+  border-radius: 12px !important;
+  padding: 18px !important;
+  cursor: pointer !important;
+}
+
+.s-ajustes .theme-card-selected,
+.s-ajustes.theme-card-selected {
+  border-radius: 12px !important;
+  border-width: 2px !important;
+  padding: 18px !important;
+  cursor: pointer !important;
+}
+
+.s-ajustes .theme-icon,
+.s-ajustes.theme-icon {
+  font-size: 22px !important;
+}
+
+.s-ajustes .theme-label,
+.s-ajustes.theme-label {
+  font-size: 12px !important;
+  font-weight: bold !important;
+}
+
+.s-ajustes .save-bar,
+.s-ajustes.save-bar {
+  border-radius: 14px !important;
+  padding: 18px 22px 18px 22px !important;
+}
+
+.s-ajustes .save-icon,
+.s-ajustes.save-icon {
+  font-size: 20px !important;
+}
+
+.s-ajustes .save-title,
+.s-ajustes.save-title {
+  font-size: 13.5px !important;
+  font-weight: bold !important;
+}
+
+.s-ajustes .save-subtitle,
+.s-ajustes.save-subtitle {
+  font-size: 10.5px !important;
+}
+
+.s-ajustes .btn-guardar,
+.s-ajustes.btn-guardar {
+  color: white !important;
+  font-weight: bold !important;
+  font-size: 12.5px !important;
+  border-radius: 10px !important;
+  padding: 12px 22px 12px 22px !important;
+  cursor: pointer !important;
+}
+
+.s-ajustes .btn-guardar:hover,
+.s-ajustes.btn-guardar:hover {
+  transform: scaleX(1.02) scaleY(1.02);
+}
+
+.s-ajustes .brand-title,
+.s-ajustes.brand-title {
+  font-size: 30px !important;
+  font-weight: bold !important;
+}
+
+.s-ajustes .brand-subtitle,
+.s-ajustes.brand-subtitle {
+  font-size: 13px !important;
+}
+
+.s-ajustes .divider,
+.s-ajustes.divider {
+  border-radius: 4px !important;
+}
+
+.s-ajustes .brand-desc,
+.s-ajustes.brand-desc {
+  font-size: 12.5px !important;
+}
+
+.s-ajustes .info-row,
+.s-ajustes.info-row {
+  padding: 14px 4px 14px 4px !important;
+  --h: flex-start !important;
+  --v: flex-start !important;
+}
+
+.s-ajustes .info-divider,
+.s-ajustes.info-divider {
+  min-height: 1px !important;
+  max-height: 1px !important;
+}
+
+.s-ajustes .info-icon-box,
+.s-ajustes.info-icon-box {
+  border-radius: 10px !important;
+  min-width: 40px !important;
+  min-height: 40px !important;
+  max-width: 40px !important;
+  max-height: 40px !important;
+}
+
+.s-ajustes .info-icon,
+.s-ajustes.info-icon {
+  font-size: 16px !important;
+}
+
+.s-ajustes .info-title,
+.s-ajustes.info-title {
+  font-size: 13.5px !important;
+  font-weight: bold !important;
+}
+
+.s-ajustes .team-member,
+.s-ajustes.team-member,
+.s-ajustes .team-group-label,
+.s-ajustes.team-group-label,
+.s-ajustes .team-group-value,
+.s-ajustes.team-group-value {
+  font-size: 12px !important;
+}
+
+.s-ajustes .team-group-value,
+.s-ajustes.team-group-value {
+  font-weight: bold !important;
+}
+
+.s-ajustes .footer-text,
+.s-ajustes.footer-text {
+  font-size: 10.5px !important;
+}
+
+.s-ajustes .fx-scroll,
+.s-ajustes.fx-scroll {
+  background-color: transparent;
+  /* -fx-background: transparent */
+}
+
+/* ===== [UNMAPPED] reglas de nodos internos de JavaFX (no existen en HTML); revisar a mano ===== 
+.scroll-pane .viewport,.scroll-pane > .viewport {
+  -fx-background-color: transparent;
+  -fx-background: transparent;
+}
+*/

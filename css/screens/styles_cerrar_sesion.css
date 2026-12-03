@@ -1,0 +1,117 @@
+.s-cerrar-sesion .logout-overlay,
+.s-cerrar-sesion.logout-overlay {
+  background-color: rgba(2, 6, 20, 0.72);
+  font-family: "Segoe UI", "Century Gothic", sans-serif;
+}
+
+.s-cerrar-sesion .logout-card,
+.s-cerrar-sesion.logout-card {
+  background-color: #0d1226;
+  border-radius: 24px;
+  border-color: rgba(124, 58, 237, 0.35);
+  border-style: solid;
+  border-width: 1.4px;
+  filter: drop-shadow(0px 14px 20px rgba(0, 0, 0, 0.55));
+}
+
+.s-cerrar-sesion .logout-icon-ring,
+.s-cerrar-sesion.logout-icon-ring {
+  fill: transparent;
+  stroke-width: 3.5;
+  stroke: linear-gradient(to bottom right, #3b82f6, #7c3aed, #ec4899);
+}
+
+.s-cerrar-sesion .logout-icon-symbol,
+.s-cerrar-sesion.logout-icon-symbol {
+  font-size: 42px;
+  font-weight: bold;
+  color: linear-gradient(to bottom, #fb7185, #e11d48);
+}
+
+.s-cerrar-sesion .sparkle,
+.s-cerrar-sesion.sparkle {
+  color: #8b5cf6;
+  opacity: 0.8;
+}
+
+.s-cerrar-sesion .sparkle-1,
+.s-cerrar-sesion.sparkle-1 {
+  font-size: 15px;
+}
+
+.s-cerrar-sesion .sparkle-2,
+.s-cerrar-sesion.sparkle-2 {
+  font-size: 10px;
+  color: #60a5fa;
+}
+
+.s-cerrar-sesion .sparkle-3,
+.s-cerrar-sesion.sparkle-3 {
+  font-size: 13px;
+}
+
+.s-cerrar-sesion .logout-title,
+.s-cerrar-sesion.logout-title {
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.s-cerrar-sesion .logout-subtitle,
+.s-cerrar-sesion.logout-subtitle {
+  color: rgba(255, 255, 255, 0.62);
+  font-size: 13.5px;
+  /* [fx] -fx-line-spacing: 3 */
+}
+
+.s-cerrar-sesion .logout-divider-line,
+.s-cerrar-sesion.logout-divider-line {
+  background-image: linear-gradient(to right, rgba(59, 130, 246, 0), #7c3aed, rgba(236, 72, 153, 0));
+}
+
+.s-cerrar-sesion .logout-divider-dot,
+.s-cerrar-sesion.logout-divider-dot {
+  fill: #60a5fa;
+  filter: drop-shadow(0px 0px 4px rgba(96, 165, 250, 0.85));
+}
+
+.s-cerrar-sesion .btn-cancelar,
+.s-cerrar-sesion.btn-cancelar {
+  background-color: rgba(255, 255, 255, 0.04);
+  border-radius: 12px;
+  border-color: rgba(96, 165, 250, 0.4);
+  border-style: solid;
+  border-width: 1.4px;
+  color: #60a5fa;
+  font-size: 13.5px;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 14px 0 14px 0;
+}
+
+.s-cerrar-sesion .btn-cancelar:hover,
+.s-cerrar-sesion.btn-cancelar:hover {
+  background-color: rgba(96, 165, 250, 0.12);
+}
+
+.s-cerrar-sesion .btn-confirmar,
+.s-cerrar-sesion.btn-confirmar {
+  background-image: linear-gradient(to right, #2563eb, #7c3aed);
+  border-radius: 12px;
+  color: white;
+  font-size: 13.5px;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 14px 0 14px 0;
+  filter: drop-shadow(0px 5px 9px rgba(99, 102, 241, 0.5));
+}
+
+.s-cerrar-sesion .btn-confirmar:hover,
+.s-cerrar-sesion.btn-confirmar:hover {
+  background-image: linear-gradient(to right, #3b82f6, #8b5cf6);
+}
+
+.s-cerrar-sesion .btn-confirmar:active,
+.s-cerrar-sesion.btn-confirmar:active {
+  background-image: linear-gradient(to right, #1d4ed8, #6d28d9);
+}

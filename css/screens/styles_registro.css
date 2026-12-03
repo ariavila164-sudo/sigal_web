@@ -1,0 +1,308 @@
+.s-registro .login-root,
+.s-registro.login-root {
+  background-color: #05070f;
+  font-family: "Segoe UI", "Century Gothic", sans-serif;
+}
+
+.s-registro .login-card,
+.s-registro.login-card {
+  background-color: #0b0f24;
+  border-radius: 22px;
+  border-color: rgba(79, 195, 255, 0.25);
+  border-style: solid;
+  border-width: 1px;
+  filter: drop-shadow(0px 0px 30px rgba(79,140,255,0.35));
+}
+
+.s-registro .login-left,
+.s-registro.login-left {
+  background-color: black;
+  background-image: url("../../assets/fondo_registro.jpg");
+  background-size: cover;
+  background-position: center center;
+  border-radius: 22px 0 0 22px;
+}
+
+.s-registro .login-left-overlay,
+.s-registro.login-left-overlay {
+  background-image: linear-gradient(to bottom, rgba(5,7,20,0.75), rgba(6,10,30,0.94));
+  border-radius: 22px 0 0 22px;
+}
+
+.s-registro .login-tagline,
+.s-registro.login-tagline {
+  color: #e7f1ff;
+  font-size: 15px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.s-registro .login-divider,
+.s-registro.login-divider {
+  background-image: linear-gradient(to right, #3b82f6, #8b5cf6);
+  border-radius: 4px;
+}
+
+.s-registro .login-info-chip,
+.s-registro.login-info-chip {
+  background-color: rgba(20, 28, 58, 0.75);
+  border-radius: 14px;
+  border-color: rgba(79, 140, 255, 0.35);
+  border-style: solid;
+  border-width: 1px;
+  padding: 14px 16px 14px 14px;
+}
+
+.s-registro .login-info-icon-box,
+.s-registro.login-info-icon-box {
+  background-image: linear-gradient(to bottom right, #3b82f6, #7c3aed);
+  border-radius: 10px;
+  min-width: 34px;
+  min-height: 34px;
+  max-width: 34px;
+  max-height: 34px;
+  --h: center;
+  --v: center;
+}
+
+.s-registro .login-info-text,
+.s-registro.login-info-text {
+  color: #cfe0ff;
+  font-size: 12.5px;
+}
+
+.s-registro .login-utng-sep,
+.s-registro.login-utng-sep {
+  background-color: rgba(255,255,255,0.35);
+}
+
+.s-registro .login-utng-text,
+.s-registro.login-utng-text {
+  color: rgba(255,255,255,0.55);
+  font-size: 10.5px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+.s-registro .login-right,
+.s-registro.login-right {
+  background-color: #0b0f24;
+  border-radius: 0 22px 22px 0;
+}
+
+.s-registro .login-avatar-box,
+.s-registro.login-avatar-box {
+  background-color: rgba(59, 130, 246, 0.15);
+  border-radius: 50%;
+  border-color: #3b82f6;
+  border-style: solid;
+  border-width: 1.5px;
+  min-width: 52px;
+  min-height: 52px;
+  max-width: 52px;
+  max-height: 52px;
+  --h: center;
+  --v: center;
+}
+
+.s-registro .login-title,
+.s-registro.login-title {
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.s-registro .login-subtitle,
+.s-registro.login-subtitle {
+  color: rgba(255,255,255,0.55);
+  font-size: 12.5px;
+}
+
+.s-registro .field-label,
+.s-registro.field-label {
+  color: rgba(255,255,255,0.8);
+  font-size: 12.5px;
+  font-weight: bold;
+}
+
+.s-registro .input-box,
+.s-registro.input-box {
+  background-color: rgba(255,255,255,0.04);
+  border-radius: 12px;
+  border-color: rgba(255,255,255,0.14);
+  border-style: solid;
+  border-width: 1px;
+  padding: 4px 14px 4px 14px;
+  min-height: 46px;
+}
+
+.s-registro .input-box:focus-within,
+.s-registro.input-box:focus-within {
+  border-color: #3b82f6;
+  border-style: solid;
+}
+
+.s-registro .input-icon,
+.s-registro.input-icon {
+  font-size: 13px;
+  opacity: 0.85;
+}
+
+.s-registro .input-field,
+.s-registro.input-field {
+  background-color: transparent;
+  color: white;
+  font-size: 13px;
+  padding: 8px 0 8px 0;
+}
+
+.s-registro .input-field::placeholder,
+.s-registro.input-field::placeholder {
+  color: rgba(255,255,255,0.35);
+}
+
+.s-registro .input-field:focus,
+.s-registro.input-field:focus {
+  background-color: transparent;
+}
+
+.s-registro .input-eye-btn,
+.s-registro.input-eye-btn {
+  background-color: transparent;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.s-registro .icon-tiny,
+.s-registro.icon-tiny {
+  min-width: 12px;
+  min-height: 12px;
+  max-width: 12px;
+  max-height: 12px;
+}
+
+.s-registro .icon-eye-slash-line,
+.s-registro.icon-eye-slash-line {
+  stroke: rgba(255,255,255,0.7);
+  stroke-width: 1.4;
+}
+
+.s-registro .icon-lock,
+.s-registro.icon-lock {
+  background-color: rgba(255,255,255,0.5);
+  -webkit-mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='4 1 16 20'><path d='M6 10V7a6 6 0 1112 0v3h1a1 1 0 011 1v9a1 1 0 01-1 1H5a1 1 0 01-1-1v-9a1 1 0 011-1h1zm2 0h8V7a4 4 0 00-8 0v3z'/></svg>") center/contain no-repeat;
+  mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='4 1 16 20'><path d='M6 10V7a6 6 0 1112 0v3h1a1 1 0 011 1v9a1 1 0 01-1 1H5a1 1 0 01-1-1v-9a1 1 0 011-1h1zm2 0h8V7a4 4 0 00-8 0v3z'/></svg>") center/contain no-repeat;
+}
+
+.s-registro .input-combo,
+.s-registro.input-combo {
+  background-color: transparent;
+  color: white;
+  font-size: 13px;
+}
+
+.s-registro .input-combo,
+.s-registro.input-combo {
+  /* [fx] -fx-mark-color: rgba(255,255,255,0.6) */
+}
+
+.s-registro .input-combo:focus,
+.s-registro.input-combo:focus,
+.s-registro .input-combo.is-showing,
+.s-registro.input-combo.is-showing {
+  background-color: transparent;
+  border-color: transparent;
+  border-style: solid;
+}
+
+.s-registro .login-submit-btn,
+.s-registro.login-submit-btn {
+  background-image: linear-gradient(to right, #2563eb, #7c3aed);
+  border-radius: 12px;
+  color: white;
+  font-size: 14.5px;
+  font-weight: bold;
+  cursor: pointer;
+  filter: drop-shadow(0px 6px 11px rgba(99,102,241,0.55));
+}
+
+.s-registro .login-submit-btn:hover,
+.s-registro.login-submit-btn:hover {
+  background-image: linear-gradient(to right, #3b82f6, #8b5cf6);
+}
+
+.s-registro .login-submit-btn:active,
+.s-registro.login-submit-btn:active {
+  background-image: linear-gradient(to right, #1d4ed8, #6d28d9);
+}
+
+.s-registro .login-secondary-btn,
+.s-registro.login-secondary-btn {
+  background-color: rgba(255,255,255,0.04);
+  border-radius: 12px;
+  border-color: rgba(255,255,255,0.18);
+  border-style: solid;
+  border-width: 1px;
+  color: rgba(255,255,255,0.85);
+  font-size: 13.5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.s-registro .login-secondary-btn:hover,
+.s-registro.login-secondary-btn:hover {
+  background-color: rgba(255,255,255,0.09);
+  border-color: rgba(255,255,255,0.32);
+  border-style: solid;
+}
+
+.s-registro .login-hr,
+.s-registro.login-hr {
+  stroke: rgba(255,255,255,0.12);
+  stroke-width: 1;
+}
+
+.s-registro .login-exclusive-text,
+.s-registro.login-exclusive-text {
+  color: rgba(255,255,255,0.4);
+  font-size: 10.5px;
+}
+
+.s-registro .login-footer-text,
+.s-registro.login-footer-text {
+  color: rgba(255,255,255,0.4);
+  font-size: 10.5px;
+}
+
+.s-registro .login-version-text,
+.s-registro.login-version-text {
+  color: rgba(255,255,255,0.28);
+  font-size: 9.5px;
+}
+
+/* ===== [UNMAPPED] reglas de nodos internos de JavaFX (no existen en HTML); revisar a mano ===== 
+.input-combo .list-cell {
+  -fx-background-color: transparent;
+  -fx-text-fill: white;
+  -fx-font-size: 13px;
+}
+
+.input-combo .arrow-button {
+  -fx-background-color: transparent;
+}
+
+.input-combo .arrow {
+  -fx-background-color: rgba(255,255,255,0.6);
+}
+
+.input-combo .list-view {
+  -fx-background-color: #101632;
+  -fx-border-color: rgba(79,140,255,0.35);
+  -fx-border-radius: 10;
+  -fx-background-radius: 10;
+}
+
+.input-combo .list-cell:filled:hover {
+  -fx-background-color: rgba(59,130,246,0.25);
+}
+*/

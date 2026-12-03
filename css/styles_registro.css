@@ -1,0 +1,303 @@
+.c-styles_registro .login-root {
+  background: #05070f;
+  font-family: "Segoe UI", "Century Gothic", sans-serif, "Segoe UI", system-ui, sans-serif;
+}
+
+.c-styles_registro .login-card {
+  background: #0b0f24;
+  border-radius: 22px;
+  border-style: solid;
+  border-color: rgba(79, 195, 255, 0.25);
+  border-width: 1px;
+  box-shadow: 0px 0px 60px 4.5px rgba(79,140,255,0.35);
+}
+
+.c-styles_registro .login-left {
+  background: black;
+  background-image: url("../assets/fondo_registro.jpg");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  border-radius: 22px 0 0 22px;
+}
+
+.c-styles_registro .login-left-overlay {
+  background: linear-gradient(to bottom, rgba(5,7,20,0.75), rgba(6,10,30,0.94));
+  border-radius: 22px 0 0 22px;
+}
+
+.c-styles_registro .login-tagline {
+  color: #e7f1ff;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.c-styles_registro .login-divider {
+  background: linear-gradient(to right, #3b82f6, #8b5cf6);
+  border-radius: 4px;
+}
+
+.c-styles_registro .login-info-chip {
+  background: rgba(20, 28, 58, 0.75);
+  border-radius: 14px;
+  border-style: solid;
+  border-color: rgba(79, 140, 255, 0.35);
+  border-width: 1px;
+  padding: 14px 16px 14px 14px;
+}
+
+.c-styles_registro .login-info-icon-box {
+  background: linear-gradient(to bottom right, #3b82f6, #7c3aed);
+  border-radius: 10px;
+  min-width: 34px;
+  min-height: 34px;
+  max-width: 34px;
+  max-height: 34px;
+}
+
+.c-styles_registro .login-info-icon-box.fx-hbox {
+  justify-content: center;
+  align-items: center;
+}
+
+.c-styles_registro .login-info-icon-box.fx-vbox {
+  justify-content: center;
+  align-items: center;
+}
+
+.c-styles_registro .login-info-icon-box.fx-stack {
+  justify-items: center;
+  align-items: center;
+}
+
+.c-styles_registro .login-info-icon-box.fx-labeled {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.c-styles_registro .login-info-text {
+  color: #cfe0ff;
+  font-size: 12.5px;
+}
+
+.c-styles_registro .login-utng-sep {
+  background: rgba(255,255,255,0.35);
+}
+
+.c-styles_registro .login-utng-text {
+  color: rgba(255,255,255,0.55);
+  font-size: 10.5px;
+  font-weight: bold;
+}
+
+.c-styles_registro .login-right {
+  background: #0b0f24;
+  border-radius: 0 22px 22px 0;
+}
+
+.c-styles_registro .login-avatar-box {
+  background: rgba(59, 130, 246, 0.15);
+  border-radius: 50%;
+  border-style: solid;
+  border-color: #3b82f6;
+  border-width: 1.5px;
+  min-width: 52px;
+  min-height: 52px;
+  max-width: 52px;
+  max-height: 52px;
+}
+
+.c-styles_registro .login-avatar-box.fx-hbox {
+  justify-content: center;
+  align-items: center;
+}
+
+.c-styles_registro .login-avatar-box.fx-vbox {
+  justify-content: center;
+  align-items: center;
+}
+
+.c-styles_registro .login-avatar-box.fx-stack {
+  justify-items: center;
+  align-items: center;
+}
+
+.c-styles_registro .login-avatar-box.fx-labeled {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.c-styles_registro .login-title {
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.c-styles_registro .login-subtitle {
+  color: rgba(255,255,255,0.55);
+  font-size: 12.5px;
+}
+
+.c-styles_registro .field-label {
+  color: rgba(255,255,255,0.8);
+  font-size: 12.5px;
+  font-weight: bold;
+}
+
+.c-styles_registro .input-box {
+  background: rgba(255,255,255,0.04);
+  border-radius: 12px;
+  border-style: solid;
+  border-color: rgba(255,255,255,0.14);
+  border-width: 1px;
+  padding: 4px 14px 4px 14px;
+  min-height: 46px;
+}
+
+.c-styles_registro .input-box:focus-within-within {
+  border-style: solid;
+  border-color: #3b82f6;
+  border-width: 1px;
+}
+
+.c-styles_registro .input-icon {
+  font-size: 13px;
+  opacity: 0.85;
+}
+
+.c-styles_registro .input-field {
+  background: transparent;
+  color: white;
+  font-size: 13px;
+  padding: 8px 0 8px 0;
+}
+
+.c-styles_registro .input-field::placeholder {
+  color: rgba(255,255,255,0.35);
+  opacity: 1;
+}
+
+.c-styles_registro .input-field:focus-within {
+  background: transparent;
+}
+
+.c-styles_registro .input-eye-btn {
+  background: transparent;
+  padding: 4px;
+  cursor: pointer;
+}
+
+.c-styles_registro .icon-tiny {
+  min-width: 12px;
+  min-height: 12px;
+  max-width: 12px;
+  max-height: 12px;
+}
+
+.c-styles_registro .icon-eye-slash-line {
+  stroke: rgba(255,255,255,0.7);
+  stroke-width: 1.4;
+}
+
+.c-styles_registro .icon-lock {
+  background: rgba(255,255,255,0.5);
+  mask: url("data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20viewBox=%274%201%2016%2020%27%3E%3Cpath%20d=%27M6%2010V7a6%206%200%201112%200v3h1a1%201%200%20011%201v9a1%201%200%2001-1%201H5a1%201%200%2001-1-1v-9a1%201%200%20011-1h1zm2%200h8V7a4%204%200%2000-8%200v3z%27/%3E%3C/svg%3E") center / contain no-repeat;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20viewBox=%274%201%2016%2020%27%3E%3Cpath%20d=%27M6%2010V7a6%206%200%201112%200v3h1a1%201%200%20011%201v9a1%201%200%2001-1%201H5a1%201%200%2001-1-1v-9a1%201%200%20011-1h1zm2%200h8V7a4%204%200%2000-8%200v3z%27/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+.c-styles_registro .input-combo,
+.c-styles_registro .input-combo .list-cell {
+  background: transparent;
+  color: white;
+  font-size: 13px;
+}
+
+.c-styles_registro .input-combo .mark {
+  background-color: rgba(255,255,255,0.6);
+}
+
+.c-styles_registro .input-combo .arrow-button {
+  background: transparent;
+}
+
+.c-styles_registro .input-combo .arrow {
+  background: rgba(255,255,255,0.6);
+}
+
+.c-styles_registro .input-combo:focus-within {
+  background: transparent;
+  border-style: solid;
+  border-color: transparent;
+  border-width: 1px;
+}
+
+.c-styles_registro .input-combo .list-view {
+  background: #101632;
+  border-radius: 10px;
+  border-style: solid;
+  border-color: rgba(79,140,255,0.35);
+  border-width: 1px;
+}
+
+.c-styles_registro .input-combo .list-cell.filled:hover {
+  background: rgba(59,130,246,0.25);
+}
+
+.c-styles_registro .login-submit-btn {
+  background: linear-gradient(to right, #2563eb, #7c3aed);
+  border-radius: 12px;
+  color: white;
+  font-size: 14.5px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0px 6px 22px 2.75px rgba(99,102,241,0.55);
+}
+
+.c-styles_registro .login-submit-btn:hover {
+  background: linear-gradient(to right, #3b82f6, #8b5cf6);
+}
+
+.c-styles_registro .login-submit-btn:active {
+  background: linear-gradient(to right, #1d4ed8, #6d28d9);
+}
+
+.c-styles_registro .login-secondary-btn {
+  background: rgba(255,255,255,0.04);
+  border-radius: 12px;
+  border-style: solid;
+  border-color: rgba(255,255,255,0.18);
+  border-width: 1px;
+  color: rgba(255,255,255,0.85);
+  font-size: 13.5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.c-styles_registro .login-secondary-btn:hover {
+  background: rgba(255,255,255,0.09);
+  border-style: solid;
+  border-color: rgba(255,255,255,0.32);
+  border-width: 1px;
+}
+
+.c-styles_registro .login-hr {
+  stroke: rgba(255,255,255,0.12);
+  stroke-width: 1;
+}
+
+.c-styles_registro .login-exclusive-text {
+  color: rgba(255,255,255,0.4);
+  font-size: 10.5px;
+}
+
+.c-styles_registro .login-footer-text {
+  color: rgba(255,255,255,0.4);
+  font-size: 10.5px;
+}
+
+.c-styles_registro .login-version-text {
+  color: rgba(255,255,255,0.28);
+  font-size: 9.5px;
+}

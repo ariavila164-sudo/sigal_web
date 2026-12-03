@@ -1,0 +1,418 @@
+.c-styles_horarios .page-root {
+  background: #060b22;
+  font-family: "Segoe UI", "Century Gothic", sans-serif, "Segoe UI", system-ui, sans-serif;
+}
+
+.c-styles_horarios .card {
+  background: rgba(15,22,50,0.75);
+  border-radius: 14px;
+  border-style: solid;
+  border-color: rgba(79,195,255,0.55);
+  border-width: 1px;
+  padding: 16px;
+  box-shadow: 0px 0px 22px 2.75px rgba(79,195,255,0.35);
+}
+
+.c-styles_horarios .field-label {
+  color: #9db4d1;
+  font-size: 10.5px;
+  font-weight: bold;
+}
+
+.c-styles_horarios .input-combo {
+  background: #0d1526;
+  border-radius: 8px;
+  border-style: solid;
+  border-color: rgba(79,195,255,0.20);
+  border-width: 1px;
+  min-height: 38px;
+}
+
+.c-styles_horarios .input-combo .mark {
+  background-color: #4fc3ff;
+}
+
+.c-styles_horarios .input-combo .list-cell {
+  background: transparent;
+  color: #e6eefc;
+  font-size: 11.5px;
+  padding: 6px 0 6px 10px;
+}
+
+.c-styles_horarios .input-combo .arrow-button {
+  background: transparent;
+}
+
+.c-styles_horarios .input-combo .arrow {
+  background: #4fc3ff;
+}
+
+.c-styles_horarios .input-combo:focus-within {
+  border-style: solid;
+  border-color: #4fc3ff;
+  border-width: 1px;
+}
+
+.c-styles_horarios .input-combo .list-view {
+  background: #0d1526;
+  border-radius: 8px;
+  border-style: solid;
+  border-color: rgba(79,195,255,0.25);
+  border-width: 1px;
+}
+
+.c-styles_horarios .input-combo .list-cell.filled:hover {
+  background: rgba(79,195,255,0.15);
+}
+
+.c-styles_horarios .input-combo .list-cell.filled.selected {
+  background: rgba(79,195,255,0.25);
+}
+
+.c-styles_horarios .input-date {
+  background: #0d1526;
+  border-radius: 8px;
+  border-style: solid;
+  border-color: rgba(79,195,255,0.20);
+  border-width: 1px;
+  min-height: 38px;
+}
+
+.c-styles_horarios .input-date .text-field {
+  background: transparent;
+  color: #e6eefc;
+  font-size: 11.5px;
+}
+
+.c-styles_horarios .input-date .arrow-button {
+  background: transparent;
+}
+
+.c-styles_horarios .input-date .arrow-button .arrow {
+  background: #4fc3ff;
+}
+
+.c-styles_horarios .view-toggle-group {
+  background: #0d1526;
+  border-radius: 8px;
+  border-style: solid;
+  border-color: rgba(79,195,255,0.20);
+  border-width: 1px;
+  padding: 3px;
+}
+
+.c-styles_horarios .view-toggle-btn {
+  background: transparent;
+  border-radius: 6px;
+  color: #9db4d1;
+  font-size: 11.5px;
+  font-weight: bold;
+  padding: 7px 13px 7px 13px;
+  cursor: pointer;
+}
+
+.c-styles_horarios .view-toggle-btn.selected {
+  background: linear-gradient(to right, #1f6fd6, #4fc3ff);
+  color: white;
+}
+
+.c-styles_horarios .btn-primary {
+  background: linear-gradient(to right, #1f6fd6, #4fc3ff);
+  border-radius: 8px;
+  color: white;
+  font-size: 12.5px;
+  font-weight: bold;
+  padding: 10px 18px 10px 18px;
+  cursor: pointer;
+  box-shadow: 0px 4px 18px 1.8px rgba(79,195,255,0.45);
+}
+
+.c-styles_horarios .btn-primary:hover {
+  background: linear-gradient(to right, #2a7ee6, #66cdff);
+}
+
+.c-styles_horarios .btn-primary:active {
+  background: linear-gradient(to right, #1a5cb8, #3aa8e6);
+}
+
+.c-styles_horarios .btn-secondary {
+  background: transparent;
+  border-radius: 8px;
+  border-style: solid;
+  border-color: rgba(157,180,209,0.35);
+  border-width: 1px;
+  color: #9db4d1;
+  font-size: 12.5px;
+  font-weight: bold;
+  padding: 10px 16px 10px 16px;
+  cursor: pointer;
+}
+
+.c-styles_horarios .btn-secondary:hover {
+  background: rgba(157,180,209,0.08);
+}
+
+.c-styles_horarios .legend-title {
+  color: #9db4d1;
+  font-size: 12.5px;
+  font-weight: bold;
+}
+
+.c-styles_horarios .legend-text {
+  color: #9db4d1;
+  font-size: 12px;
+}
+
+.c-styles_horarios .grid-scroll {
+  background: transparent;
+}
+
+.c-styles_horarios .grid-scroll > .viewport {
+  background: transparent;
+}
+
+.c-styles_horarios .horario-grid {
+  background: transparent;
+}
+
+.c-styles_horarios .grid-header-cell {
+  background: #0a1120;
+  border-style: solid;
+  border-color: transparent transparent rgba(79,195,255,0.12) transparent;
+  border-width: 0 0 1px 0;
+  color: #4fc3ff;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 12px 8px 12px 8px;
+}
+
+.c-styles_horarios .grid-hora-cell {
+  background: #0d1526;
+  border-style: solid;
+  border-color: transparent rgba(79,195,255,0.08) rgba(79,195,255,0.08) transparent;
+  border-width: 0 1px 1px 0;
+  color: #9db4d1;
+  font-size: 11.5px;
+  font-weight: bold;
+  padding: 10px 10px 10px 12px;
+}
+
+.c-styles_horarios .grid-cell {
+  border-style: solid;
+  border-color: transparent rgba(79,195,255,0.08) rgba(79,195,255,0.08) transparent;
+  border-width: 0 1px 1px 0;
+  cursor: pointer;
+}
+
+.c-styles_horarios .cell-estado-text {
+  font-size: 11.5px;
+  font-weight: bold;
+}
+
+.c-styles_horarios .cell-detalle-text {
+  font-size: 10px;
+  text-align: center;
+}
+
+.c-styles_horarios .cell-libre {
+  background: rgba(34,197,94,0.08);
+}
+
+.c-styles_horarios .cell-libre .cell-estado-text {
+  color: #4ade80;
+}
+
+.c-styles_horarios .cell-libre:hover {
+  background: rgba(34,197,94,0.18);
+}
+
+.c-styles_horarios .cell-asignado {
+  background: rgba(79,195,255,0.14);
+}
+
+.c-styles_horarios .cell-asignado .cell-estado-text {
+  color: #4fc3ff;
+}
+
+.c-styles_horarios .cell-asignado .cell-detalle-text {
+  color: #cfe0f5;
+}
+
+.c-styles_horarios .cell-asignado:hover {
+  background: rgba(79,195,255,0.24);
+}
+
+.c-styles_horarios .cell-ocupado {
+  background: rgba(245,158,11,0.14);
+}
+
+.c-styles_horarios .cell-ocupado .cell-estado-text {
+  color: #f59e0b;
+}
+
+.c-styles_horarios .cell-ocupado .cell-detalle-text {
+  color: #cfe0f5;
+}
+
+.c-styles_horarios .cell-ocupado:hover {
+  background: rgba(245,158,11,0.24);
+}
+
+.c-styles_horarios .divisor-vespertino {
+  background: #0a1120;
+  border-style: solid;
+  border-color: transparent transparent rgba(79,195,255,0.12) transparent;
+  border-width: 0 0 1px 0;
+  color: #4fc3ff;
+  font-size: 12.5px;
+  font-weight: bold;
+  padding: 8px;
+}
+
+.c-styles_horarios .divisor-vespertino.fx-hbox {
+  justify-content: center;
+  align-items: center;
+}
+
+.c-styles_horarios .divisor-vespertino.fx-vbox {
+  justify-content: center;
+  align-items: center;
+}
+
+.c-styles_horarios .divisor-vespertino.fx-stack {
+  justify-items: center;
+  align-items: center;
+}
+
+.c-styles_horarios .divisor-vespertino.fx-labeled {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.c-styles_horarios .empty-icon {
+  font-size: 34px;
+}
+
+.c-styles_horarios .empty-title {
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.c-styles_horarios .empty-text {
+  color: #7c8bb5;
+  font-size: 12.5px;
+}
+
+.c-styles_horarios .footer-icon {
+  color: #4fc3ff;
+  font-size: 12px;
+}
+
+.c-styles_horarios .footer-text {
+  color: #7c8bb5;
+  font-size: 11.5px;
+}
+
+.c-styles_horarios .dialog-asignacion {
+  background: #0a1120;
+}
+
+.c-styles_horarios .dialog-asignacion .label {
+  color: #cfe0f5;
+}
+
+.c-styles_horarios .dialog-asignacion .header-panel {
+  background: #0a1120;
+}
+
+.c-styles_horarios .dialog-asignacion .header-panel .label {
+  color: white;
+}
+
+.c-styles_horarios .dialog-asignacion .text-field,
+.c-styles_horarios .dialog-asignacion .combo-box {
+  background: #0d1526;
+  border-radius: 7px;
+  border-style: solid;
+  border-color: rgba(79,195,255,0.20);
+  border-width: 1px;
+  color: #e6eefc;
+}
+
+.c-styles_horarios .dialog-asignacion .content {
+  background: #0a1120;
+}
+
+.c-styles_horarios .dialog-asignacion .button-bar {
+  background: #0a1120;
+}
+
+.c-styles_horarios .dialog-asignacion .button-bar .button {
+  background: transparent;
+  border-radius: 8px;
+  border-style: solid;
+  border-color: rgba(157,180,209,0.35);
+  border-width: 1px;
+  color: #9db4d1;
+  font-size: 12.5px;
+  font-weight: bold;
+  padding: 8px 16px 8px 16px;
+  cursor: pointer;
+}
+
+.c-styles_horarios .dialog-asignacion .button-bar .button:hover {
+  background: rgba(157,180,209,0.08);
+}
+
+.c-styles_horarios .dialog-asignacion .button-bar .button.default {
+  background: linear-gradient(to right, #1f6fd6, #4fc3ff);
+  color: white;
+  box-shadow: 0px 3px 14px 1.4px rgba(79,195,255,0.45);
+}
+
+.c-styles_horarios .dialog-asignacion .button-bar .button.default:hover {
+  background: linear-gradient(to right, #2a7ee6, #66cdff);
+}
+
+.c-styles_horarios .dialog-asignacion .dialog-link {
+  border-style: solid;
+  border-color: transparent;
+  border-width: 1px;
+  color: #4fc3ff;
+  font-size: 11.5px;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 4px 16px 10px 16px;
+}
+
+.c-styles_horarios .dialog-asignacion .dialog-link:hover {
+  color: #8fe0ff;
+  text-decoration: underline;
+}
+
+/* La barra de filtros se acomoda en varias filas cuando no cabe completa. */
+.c-styles_horarios .Lhorarios_9 {
+  flex-wrap: wrap;
+  row-gap: 12px;
+}
+
+/* La cuadricula debe ocupar todo el ancho disponible del panel. */
+.c-styles_horarios [data-id="contenedorGrid"] {
+  align-items: stretch;
+}
+
+.c-styles_horarios .horario-grid {
+  width: 100%;
+}
+
+.c-styles_horarios [data-id="scrollHorario"]::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+.c-styles_horarios [data-id="scrollHorario"]::-webkit-scrollbar-thumb {
+  background: rgba(79, 195, 255, 0.28);
+  border-radius: 8px;
+}

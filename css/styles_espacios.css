@@ -1,0 +1,466 @@
+.c-styles_espacios .page-root {
+  background: #060b22;
+  font-family: "Segoe UI", "Century Gothic", sans-serif, "Segoe UI", system-ui, sans-serif;
+}
+
+.c-styles_espacios .card {
+  background: rgba(15,22,50,0.75);
+  border-radius: 14px;
+  border-style: solid;
+  border-color: rgba(79,195,255,0.14);
+  border-width: 1px;
+  padding: 18px;
+}
+
+.c-styles_espacios .card-title {
+  color: #a855f7;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.c-styles_espacios .field-label {
+  color: #9db4d1;
+  font-size: 10.5px;
+  font-weight: bold;
+}
+
+.c-styles_espacios .input-box {
+  background: #0d1526;
+  border-radius: 7px;
+  border-style: solid;
+  border-color: rgba(79,195,255,0.20);
+  border-width: 1px;
+  padding: 3px 10px 3px 10px;
+  min-height: 34px;
+}
+
+.c-styles_espacios .input-box:focus-within-within {
+  border-style: solid;
+  border-color: #4fc3ff;
+  border-width: 1px;
+}
+
+.c-styles_espacios .input-icon {
+  color: #9db4d1;
+  font-size: 11.5px;
+  opacity: 0.85;
+}
+
+.c-styles_espacios .input-field {
+  background: transparent;
+  color: #e6eefc;
+  font-size: 11.5px;
+}
+
+.c-styles_espacios .input-field::placeholder {
+  color: #57708f;
+  opacity: 1;
+}
+
+.c-styles_espacios .input-field:focus-within {
+  background: transparent;
+}
+
+.c-styles_espacios .input-textarea {
+  background: #14265c;
+  border-radius: 7px;
+  border-style: solid;
+  border-color: rgba(79,195,255,0.20);
+  border-width: 1px;
+  color: white;
+  font-size: 11.5px;
+}
+
+.c-styles_espacios .input-textarea:focus-within-within {
+  border-style: solid;
+  border-color: #4fc3ff;
+  border-width: 1px;
+}
+
+.c-styles_espacios .input-textarea .content {
+  background: #14265c;
+  border-radius: 7px;
+}
+
+.c-styles_espacios .input-textarea .text-area {
+  background: transparent;
+}
+
+.c-styles_espacios .input-textarea .prompt-text {
+  fill: #57708f;
+}
+
+.c-styles_espacios .input-textarea .scroll-pane,
+.c-styles_espacios .input-textarea .viewport {
+  background: transparent;
+}
+
+.c-styles_espacios .input-combo {
+  background: #0d1526;
+  border-radius: 7px;
+  border-style: solid;
+  border-color: rgba(56, 26, 138, 0.2);
+  border-width: 1px;
+  min-height: 34px;
+}
+
+.c-styles_espacios .input-combo .mark {
+  background-color: #4fc3ff;
+}
+
+.c-styles_espacios .input-combo:focus-within {
+  border-style: solid;
+  border-color: #4fc3ff;
+  border-width: 1px;
+}
+
+.c-styles_espacios .input-combo .list-cell {
+  background: transparent;
+  color: #e6eefc;
+  font-size: 11.5px;
+  padding: 5px 8px 5px 8px;
+}
+
+.c-styles_espacios .input-combo .arrow-button {
+  background: transparent;
+}
+
+.c-styles_espacios .input-combo .arrow {
+  background: #9db4d1;
+}
+
+.c-styles_espacios .input-combo .list-view {
+  background: #0d1526;
+  border-radius: 7px;
+  border-style: solid;
+  border-color: rgba(56, 26, 138, 0.2);
+  border-width: 1px;
+}
+
+.c-styles_espacios .input-combo .list-cell.filled:hover {
+  background: rgba(56, 26, 138, 0.2);
+}
+
+.c-styles_espacios .input-combo .list-cell.filled.selected {
+  background: rgba(56, 26, 138, 0.2);
+}
+
+.c-styles_espacios .primary-btn {
+  background: linear-gradient(to right, #7b2ff7 0%, #a855f7 100%);
+  border-radius: 7px;
+  color: white;
+  font-size: 11.5px;
+  font-weight: bold;
+  padding: 8px 16px 8px 16px;
+  cursor: pointer;
+  box-shadow: 0px 3px 14px 1.4px rgba(168,85,247,0.4);
+}
+
+.c-styles_espacios .primary-btn:hover {
+  background: linear-gradient(to right, #8b3ffc, #b968ff);
+}
+
+.c-styles_espacios .primary-btn:active {
+  background: linear-gradient(to right, #6a1fe0, #9333ea);
+}
+
+.c-styles_espacios .btn-nuevo {
+  background: linear-gradient(to right, #1f6fd6, #4fc3ff);
+  border-radius: 7px;
+  color: white;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 6px 12px 6px 12px;
+  cursor: pointer;
+}
+
+.c-styles_espacios .btn-nuevo:hover {
+  background: linear-gradient(to right, #2a7ee6, #66cdff);
+}
+
+.c-styles_espacios .secondary-btn {
+  background: transparent;
+  border-radius: 7px;
+  border-style: solid;
+  border-color: rgba(157,180,209,0.35);
+  border-width: 1px;
+  color: #9db4d1;
+  font-size: 11.5px;
+  font-weight: bold;
+  padding: 8px 14px 8px 14px;
+  cursor: pointer;
+}
+
+.c-styles_espacios .secondary-btn:hover {
+  background: rgba(157,180,209,0.08);
+}
+
+.c-styles_espacios .cancel-btn {
+  background: rgba(239, 68, 68, 0.12);
+  border-radius: 7px;
+  border-style: solid;
+  border-color: rgba(239, 68, 68, 0.4);
+  border-width: 1px;
+  color: #f87171;
+  font-size: 11.5px;
+  font-weight: bold;
+  padding: 8px 14px 8px 14px;
+  cursor: pointer;
+}
+
+.c-styles_espacios .cancel-btn:hover {
+  background: rgba(239, 68, 68, 0.22);
+}
+
+.c-styles_espacios .icon-btn {
+  background: transparent;
+  border-radius: 7px;
+  border-style: solid;
+  border-color: rgba(157,180,209,0.30);
+  border-width: 1px;
+  color: #9db4d1;
+  font-size: 12px;
+  min-width: 34px;
+  min-height: 34px;
+  cursor: pointer;
+}
+
+.c-styles_espacios .icon-btn:hover {
+  background: rgba(79,195,255,0.12);
+}
+
+.c-styles_espacios .accion-editar-btn,
+.c-styles_espacios .accion-eliminar-btn {
+  border-radius: 8px;
+  color: white;
+  font-size: 11.5px;
+  padding: 0;
+  min-width: 28px;
+  min-height: 28px;
+  max-width: 28px;
+  max-height: 28px;
+  cursor: pointer;
+}
+
+.c-styles_espacios .accion-editar-btn {
+  background: #1f6fd6;
+}
+
+.c-styles_espacios .accion-editar-btn:hover {
+  background: #4fc3ff;
+}
+
+.c-styles_espacios .accion-eliminar-btn {
+  background: #dc2626;
+}
+
+.c-styles_espacios .accion-eliminar-btn:hover {
+  background: #ef4444;
+}
+
+.c-styles_espacios .data-table {
+  background: transparent;
+  border-radius: 10px;
+  border-style: solid;
+  border-color: rgba(79,195,255,0.12);
+  border-width: 1px;
+}
+
+.c-styles_espacios .data-table .column-header-background {
+  background: #0d1526;
+  border-radius: 10px 10px 0 0;
+}
+
+.c-styles_espacios .data-table .column-header,
+.c-styles_espacios .data-table .filler {
+  background: transparent;
+  border-style: solid;
+  border-color: transparent;
+  border-width: 1px;
+}
+
+.c-styles_espacios .data-table .column-header .label {
+  color: #9db4d1;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.c-styles_espacios .data-table .table-row-cell {
+  background: rgba(15,22,50,0.75);
+  border-style: solid;
+  border-color: transparent transparent rgba(79,195,255,0.08) transparent;
+  border-width: 1px;
+}
+
+.c-styles_espacios .data-table .table-row-cell:nth-child(odd) {
+  background: rgba(20,28,60,0.75);
+}
+
+.c-styles_espacios .data-table .table-row-cell.selected {
+  background: rgba(79,195,255,0.20);
+}
+
+.c-styles_espacios .data-table .table-cell {
+  color: #d7e2f5;
+  font-size: 11.5px;
+  padding: 7px 10px 7px 10px;
+}
+
+.c-styles_espacios .data-table .table-cell.fx-hbox {
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.c-styles_espacios .data-table .table-cell.fx-vbox {
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.c-styles_espacios .data-table .table-cell.fx-stack {
+  justify-items: start;
+  align-items: center;
+}
+
+.c-styles_espacios .data-table .table-cell.fx-labeled {
+  justify-content: flex-start;
+  align-items: center;
+  text-align: left;
+}
+
+.c-styles_espacios .data-table .placeholder .label {
+  color: #5a6690;
+}
+
+.c-styles_espacios .estado-badge {
+  border-radius: 20px;
+  font-size: 10.5px;
+  font-weight: bold;
+  padding: 3px 10px 3px 10px;
+}
+
+.c-styles_espacios .estado-disponible {
+  background: rgba(34, 197, 94, 0.18);
+  color: #4ade80;
+}
+
+.c-styles_espacios .estado-ocupado {
+  background: rgba(249, 115, 22, 0.18);
+  color: #fb923c;
+}
+
+.c-styles_espacios .estado-mantenimiento {
+  background: rgba(59, 130, 246, 0.18);
+  color: #60a5fa;
+}
+
+.c-styles_espacios .estado-fuera {
+  background: rgba(148, 163, 184, 0.18);
+  color: #cbd5e1;
+}
+
+.c-styles_espacios .results-label {
+  color: #5a6690;
+  font-size: 11px;
+}
+
+.c-styles_espacios .themed-dialog {
+  background: #0d1526;
+}
+
+.c-styles_espacios .themed-dialog > *.header-panel {
+  background: #0d1526;
+  padding: 22px 26px 12px 26px;
+}
+
+.c-styles_espacios .themed-dialog > *.header-panel .label {
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  white-space: normal;
+}
+
+.c-styles_espacios .themed-dialog > *.header-panel .label .text {
+  white-space: normal;
+}
+
+.c-styles_espacios .themed-dialog > *.content.label {
+  color: #9db4d1;
+  font-size: 12px;
+  white-space: normal;
+}
+
+.c-styles_espacios .themed-dialog > *.content.label .text {
+  white-space: normal;
+}
+
+.c-styles_espacios .themed-dialog > *.content {
+  background: #0d1526;
+  padding: 4px 26px 20px 26px;
+}
+
+.c-styles_espacios .themed-dialog .button-bar {
+  background: #0d1526;
+  padding: 0 22px 22px 22px;
+}
+
+.c-styles_espacios .themed-dialog .button-bar .button {
+  background: transparent;
+  border-radius: 7px;
+  border-style: solid;
+  border-color: rgba(157,180,209,0.30);
+  border-width: 1px;
+  color: #9db4d1;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 8px 16px 8px 16px;
+  cursor: pointer;
+}
+
+.c-styles_espacios .themed-dialog .button-bar .button:hover {
+  background: rgba(79,195,255,0.12);
+}
+
+.c-styles_espacios .themed-dialog .button-bar .button.default {
+  background: linear-gradient(to right, #1f6fd6, #4fc3ff);
+  color: white;
+  box-shadow: 0px 3px 12px 1.2px rgba(79,195,255,0.4);
+}
+
+.c-styles_espacios .themed-dialog .button-bar .button.default:hover {
+  background: linear-gradient(to right, #2a7ee6, #66cdff);
+}
+
+/* En ventanas angostas el formulario y la tabla se apilan para conservar
+   el ancho util de las columnas. */
+@media (max-width: 1200px) {
+  .c-styles_espacios .Lespacios_15 {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .c-styles_espacios .Lespacios_11,
+  .c-styles_espacios .Lespacios_14 {
+    flex: 1 1 auto;
+    width: 100%;
+    max-width: none;
+  }
+
+  /* El formulario aprovecha el ancho en dos columnas. */
+  .c-styles_espacios .Lespacios_11 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-content: start;
+  }
+
+  .c-styles_espacios .Lespacios_11 > .Lespacios_3,
+  .c-styles_espacios .Lespacios_11 > .Lespacios_8,
+  .c-styles_espacios .Lespacios_11 > .Lespacios_10 {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 700px) {
+  .c-styles_espacios .Lespacios_11 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

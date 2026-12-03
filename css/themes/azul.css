@@ -1,0 +1,370 @@
+.ajustes-root,
+.acerca-root,
+.app-root {
+  background-color: #060b22;
+  font-family: "Segoe UI", "Century Gothic", sans-serif;
+}
+
+.ajustes-content,
+.acerca-content,
+.app-content {
+  background-color: #060b22;
+}
+
+.header-icon-box {
+  background-color: rgba(79,195,255,0.14);
+  border-radius: 14px;
+  border-color: rgba(79,195,255,0.35);
+  border-style: solid;
+  border-width: 1px;
+  min-width: 52px;
+  min-height: 52px;
+  max-width: 52px;
+  max-height: 52px;
+}
+
+.header-icon {
+  font-size: 22px;
+}
+
+.page-title {
+  color: white;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.page-subtitle {
+  color: #7c8bb5;
+  font-size: 12.5px;
+}
+
+.card {
+  background-color: rgba(15,22,50,0.75);
+  border-radius: 14px;
+  border-color: rgba(79,195,255,0.20);
+  border-style: solid;
+  border-width: 1px;
+  padding: 20px;
+}
+
+.card-icon {
+  font-size: 18px;
+}
+
+.card-title {
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.card-subtitle {
+  color: #7c8bb5;
+  font-size: 11px;
+}
+
+.avatar-circle {
+  fill: rgba(79,195,255,0.15);
+  stroke: #4fc3ff;
+  stroke-width: 1.5;
+}
+
+.avatar-icon {
+  font-size: 28px;
+}
+
+.field-label {
+  color: #7c8bb5;
+  font-size: 10.5px;
+  font-weight: bold;
+}
+
+.field-value {
+  color: #e6eefc;
+  font-size: 13.5px;
+}
+
+.link-button {
+  background-color: rgba(79,195,255,0.10);
+  color: #4fc3ff;
+  font-size: 12.5px;
+  --h: flex-start;
+  --v: center;
+  padding: 12px 14px 12px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.link-button:hover {
+  background-color: rgba(79,195,255,0.18);
+}
+
+.notif-row {
+  background-color: rgba(15,22,50,0.55);
+  border-radius: 10px;
+  padding: 12px;
+  --h: flex-start;
+  --v: center;
+}
+
+.notif-icon-blue {
+  background-color: rgba(79,195,255,0.18);
+  font-size: 16px;
+  border-radius: 8px;
+  padding: 6px;
+}
+
+.notif-icon-orange {
+  background-color: rgba(255,180,60,0.18);
+  font-size: 16px;
+  border-radius: 8px;
+  padding: 6px;
+}
+
+.notif-icon-green {
+  background-color: rgba(46,204,113,0.18);
+  font-size: 16px;
+  border-radius: 8px;
+  padding: 6px;
+}
+
+.notif-title {
+  color: white;
+  font-size: 12.5px;
+  font-weight: bold;
+}
+
+.notif-desc {
+  color: #7c8bb5;
+  font-size: 10.5px;
+}
+
+.notif-status {
+  color: #4ee08a;
+  font-size: 9.5px;
+  font-weight: bold;
+}
+
+.notif-status-off {
+  color: #7c8bb5;
+  font-size: 9.5px;
+  font-weight: bold;
+}
+
+.switch {
+  box-shadow: 0 0 0 3px #2a355c;
+  background-color: white;
+  border-radius: 20px 18px;
+  color: transparent;
+  min-width: 46px;
+  width: 46px;
+  max-width: 46px;
+  min-height: 24px;
+  height: 24px;
+  max-height: 24px;
+  cursor: pointer;
+}
+
+.switch.is-selected {
+  box-shadow: 0 0 0 3px linear-gradient(to right, #2f6bff, #4ee08a);
+  background-color: white;
+}
+
+.info-box {
+  background-color: rgba(79,195,255,0.08);
+  border-radius: 10px;
+  padding: 12px;
+  border-color: rgba(79,195,255,0.22);
+  border-style: solid;
+  border-width: 1px;
+}
+
+.info-text {
+  color: #c7cfe8;
+  font-size: 10.5px;
+}
+
+.theme-card {
+  background-color: rgba(15,22,50,0.55);
+  border-radius: 12px;
+  border-color: rgba(79,195,255,0.20);
+  border-style: solid;
+  border-width: 1px;
+  padding: 18px;
+  cursor: pointer;
+}
+
+.theme-card:hover {
+  border-color: rgba(79,195,255,0.5);
+  border-style: solid;
+}
+
+.theme-card-selected {
+  background-color: rgba(47,107,255,0.15);
+  border-radius: 12px;
+  border-color: #4fc3ff;
+  border-style: solid;
+  border-width: 2px;
+  padding: 18px;
+  cursor: pointer;
+  filter: drop-shadow(0px 3px 7px rgba(79,195,255,0.45));
+}
+
+.theme-icon {
+  font-size: 22px;
+}
+
+.theme-label {
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.save-bar {
+  background-color: rgba(15,22,50,0.75);
+  border-radius: 14px;
+  border-color: rgba(79,195,255,0.20);
+  border-style: solid;
+  border-width: 1px;
+  padding: 18px 22px 18px 22px;
+}
+
+.save-icon {
+  font-size: 20px;
+}
+
+.save-title {
+  color: white;
+  font-size: 13.5px;
+  font-weight: bold;
+}
+
+.save-subtitle {
+  color: #7c8bb5;
+  font-size: 10.5px;
+}
+
+.btn-guardar {
+  background-image: linear-gradient(to right, #2f6bff 0%, #7b2ff7 100%);
+  color: white;
+  font-weight: bold;
+  font-size: 12.5px;
+  border-radius: 10px;
+  padding: 12px 22px 12px 22px;
+  cursor: pointer;
+  filter: drop-shadow(0px 3px 7px rgba(79,195,255,0.4));
+}
+
+.btn-guardar:hover {
+  filter: drop-shadow(0px 4px 9px rgba(79,195,255,0.7));
+  transform: scaleX(1.02) scaleY(1.02);
+}
+
+.brand-title {
+  color: white;
+  font-size: 30px;
+  font-weight: bold;
+  filter: drop-shadow(0px 0px 6px #4fc3ff);
+}
+
+.brand-subtitle {
+  color: #c7cfe8;
+  font-size: 13px;
+}
+
+.divider {
+  background-image: linear-gradient(to right, #4fc3ff 0%, #7b2ff7 100%);
+  border-radius: 4px;
+}
+
+.brand-desc {
+  color: #c7cfe8;
+  font-size: 12.5px;
+}
+
+.info-row {
+  padding: 14px 4px 14px 4px;
+  --h: flex-start;
+  --v: flex-start;
+}
+
+.info-divider {
+  background-color: rgba(79,195,255,0.15);
+  min-height: 1px;
+  max-height: 1px;
+}
+
+.info-icon-box {
+  background-color: rgba(79,195,255,0.12);
+  border-radius: 10px;
+  min-width: 40px;
+  min-height: 40px;
+  max-width: 40px;
+  max-height: 40px;
+}
+
+.info-icon {
+  font-size: 16px;
+}
+
+.info-title {
+  color: white;
+  font-size: 13.5px;
+  font-weight: bold;
+}
+
+.team-member {
+  color: #c7cfe8;
+  font-size: 12px;
+}
+
+.team-group-label {
+  color: #7c8bb5;
+  font-size: 12px;
+}
+
+.team-group-value {
+  color: #4fc3ff;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.footer-text {
+  color: #7c8bb5;
+  font-size: 10.5px;
+}
+
+.confirm-dialog {
+  background-color: #0f1632;
+}
+
+.confirm-dialog .header-panel {
+  background-color: #0f1632;
+}
+
+.confirm-dialog .button-bar .fx-button {
+  background-color: rgba(79,195,255,0.15);
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.confirm-dialog .button-bar .fx-button:hover {
+  background-color: rgba(79,195,255,0.3);
+}
+
+.fx-scroll {
+  background-color: transparent;
+  /* -fx-background: transparent */
+}
+
+/* ===== [UNMAPPED] reglas de nodos internos de JavaFX (no existen en HTML); revisar a mano ===== 
+.confirm-dialog .content.label {
+  -fx-text-fill: #e6eefc;
+  -fx-font-size: 13px;
+}
+
+.scroll-pane .viewport,.scroll-pane > .viewport {
+  -fx-background-color: transparent;
+  -fx-background: transparent;
+}
+*/

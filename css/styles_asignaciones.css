@@ -1,0 +1,889 @@
+.c-styles_asignaciones * {
+  font-family: "Segoe UI", "Arial", sans-serif, "Segoe UI", system-ui, sans-serif;
+}
+
+.c-styles_asignaciones,
+.c-styles_asignaciones .menu-root {
+  background: #060b22;
+  font-family: "Segoe UI", "Century Gothic", sans-serif, "Segoe UI", system-ui, sans-serif;
+}
+
+.c-styles_asignaciones .menu-sidebar {
+  background: #0a1130;
+  border-style: solid;
+  border-color: transparent rgba(120,150,255,0.12) transparent transparent;
+  border-width: 0 1px 0 0;
+}
+
+.c-styles_asignaciones .menu-sidebar-brand {
+  border-style: solid;
+  border-color: transparent transparent rgba(120,150,255,0.12) transparent;
+  border-width: 0 0 1px 0;
+}
+
+.c-styles_asignaciones .menu-sidebar-tagline {
+  color: #7c8bb5;
+  font-size: 9.5px;
+  font-weight: bold;
+}
+
+.c-styles_asignaciones .nav-item-label {
+  color: #9aa6c9;
+  font-size: 13px;
+}
+
+.c-styles_asignaciones .nav-item:hover .nav-item-label {
+  color: #eef1fb;
+}
+
+.c-styles_asignaciones .nav-item-active .nav-item-label {
+  color: white;
+  font-weight: bold;
+}
+
+.c-styles_asignaciones .nav-item-logout-label {
+  color: #ff6b6b;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.c-styles_asignaciones .nav-icon-bar {
+  stroke: #9aa6c9;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+}
+
+.c-styles_asignaciones .nav-item:hover .nav-icon-bar,
+.c-styles_asignaciones .nav-item-active .nav-icon-bar {
+  stroke: white;
+}
+
+.c-styles_asignaciones .nav-item,
+.c-styles_asignaciones .nav-item-active,
+.c-styles_asignaciones .nav-item-logout {
+  border-radius: 10px;
+  font-size: 13px;
+  padding: 12px 14px 12px 14px;
+  cursor: pointer;
+}
+
+.c-styles_asignaciones .nav-item.fx-hbox,
+.c-styles_asignaciones .nav-item-active.fx-hbox,
+.c-styles_asignaciones .nav-item-logout.fx-hbox {
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.c-styles_asignaciones .nav-item.fx-vbox,
+.c-styles_asignaciones .nav-item-active.fx-vbox,
+.c-styles_asignaciones .nav-item-logout.fx-vbox {
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.c-styles_asignaciones .nav-item.fx-stack,
+.c-styles_asignaciones .nav-item-active.fx-stack,
+.c-styles_asignaciones .nav-item-logout.fx-stack {
+  justify-items: start;
+  align-items: center;
+}
+
+.c-styles_asignaciones .nav-item.fx-labeled,
+.c-styles_asignaciones .nav-item-active.fx-labeled,
+.c-styles_asignaciones .nav-item-logout.fx-labeled {
+  justify-content: flex-start;
+  align-items: center;
+  text-align: left;
+}
+
+.c-styles_asignaciones .nav-item {
+  background: transparent;
+  color: #9aa6c9;
+}
+
+.c-styles_asignaciones .nav-item:hover {
+  background: rgba(120,150,255,0.10);
+  color: #eef1fb;
+}
+
+.c-styles_asignaciones .nav-item-active {
+  background: linear-gradient(to right, #2f6bff 0%, #7b2ff7 100%);
+  color: white;
+  font-weight: bold;
+  box-shadow: 0px 3px 14px 1.75px rgba(80,90,255,0.4);
+}
+
+.c-styles_asignaciones .menu-sidebar-sep {
+  background: rgba(120,150,255,0.14);
+}
+
+.c-styles_asignaciones .nav-item-logout {
+  background: transparent;
+  color: #ff6b6b;
+  font-weight: bold;
+}
+
+.c-styles_asignaciones .nav-item-logout:hover {
+  background: rgba(255,107,107,0.10);
+}
+
+.c-styles_asignaciones menu-content-bg {
+  background: #060b22;
+}
+
+.c-styles_asignaciones .menu-topbar {
+  background: transparent;
+}
+
+.c-styles_asignaciones .menu-welcome-title {
+  color: white;
+  font-size: 21px;
+  font-weight: bold;
+}
+
+.c-styles_asignaciones .menu-welcome-role {
+  color: #8291bd;
+  font-size: 12px;
+}
+
+.c-styles_asignaciones .menu-topchip-icon {
+  font-size: 17px;
+}
+
+.c-styles_asignaciones .menu-topchip-title {
+  color: #e4e9f7;
+  font-size: 12.5px;
+  font-weight: bold;
+}
+
+.c-styles_asignaciones .menu-topchip-sub {
+  color: #7c8bb5;
+  font-size: 10.5px;
+}
+
+.c-styles_asignaciones .menu-avatar-chip {
+  padding: 2px 4px 2px 4px;
+}
+
+.c-styles_asignaciones .menu-avatar-circle {
+  background: rgba(120,150,255,0.15);
+  border-radius: 50%;
+  border-style: solid;
+  border-color: rgba(140,170,255,0.4);
+  border-width: 1px;
+  min-width: 44px;
+  min-height: 44px;
+  max-width: 44px;
+  max-height: 44px;
+}
+
+.c-styles_asignaciones .menu-avatar-icon {
+  font-size: 17px;
+}
+
+.c-styles_asignaciones .menu-avatar-chevron {
+  color: #7c8bb5;
+  font-size: 13px;
+}
+
+.c-styles_asignaciones .asig-row.fx-hbox {
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+.c-styles_asignaciones .asig-row.fx-vbox {
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+.c-styles_asignaciones .asig-row.fx-stack {
+  justify-items: start;
+  align-items: start;
+}
+
+.c-styles_asignaciones .asig-row.fx-labeled {
+  justify-content: flex-start;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.c-styles_asignaciones .panel-card {
+  background: rgba(15,22,50,0.75);
+  border-radius: 14px;
+  border-style: solid;
+  border-color: rgba(79,195,255,0.14);
+  border-width: 1px;
+  padding: 14px;
+}
+
+.c-styles_asignaciones .panel-card-compact {
+  background: rgba(15,22,50,0.75);
+  border-radius: 14px;
+  border-style: solid;
+  border-color: rgba(79,195,255,0.14);
+  border-width: 1px;
+  padding: 10px 14px 10px 14px;
+}
+
+.c-styles_asignaciones .panel-card-table {
+  background: transparent;
+}
+
+.c-styles_asignaciones .panel-glow-blue {
+  border-style: solid;
+  border-color: rgba(79,195,255,0.55);
+  border-width: 1px;
+  box-shadow: 0px 0px 22px 2.75px rgba(79,195,255,0.35);
+}
+
+.c-styles_asignaciones .panel-glow-purple {
+  border-style: solid;
+  border-color: rgba(168,85,247,0.55);
+  border-width: 1px;
+  box-shadow: 0px 0px 22px 2.75px rgba(168,85,247,0.35);
+}
+
+.c-styles_asignaciones .panel-glow-green {
+  border-style: solid;
+  border-color: rgba(34,197,94,0.55);
+  border-width: 1px;
+  box-shadow: 0px 0px 22px 2.75px rgba(34,197,94,0.35);
+}
+
+.c-styles_asignaciones .panel-glow-orange {
+  border-style: solid;
+  border-color: rgba(245,158,11,0.55);
+  border-width: 1px;
+  box-shadow: 0px 0px 22px 2.75px rgba(245,158,11,0.35);
+}
+
+.c-styles_asignaciones .panel-title {
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.c-styles_asignaciones .panel-title-lg {
+  color: white;
+  font-size: 19px;
+  font-weight: bold;
+}
+
+.c-styles_asignaciones .panel-link-small {
+  color: #4fc3ff;
+  font-size: 11.5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.c-styles_asignaciones .panel-icon-box-blue {
+  background: rgba(79,195,255,0.14);
+  border-radius: 9px;
+  min-width: 30px;
+  min-height: 30px;
+  max-width: 30px;
+  max-height: 30px;
+  box-shadow: 0px 0px 10px 1.75px rgba(79,195,255,0.55);
+}
+
+.c-styles_asignaciones .icon-stroke-blue {
+  fill: transparent;
+  stroke: #4fc3ff;
+  stroke-width: 1.4;
+}
+
+.c-styles_asignaciones .field-label {
+  color: #9db4d1;
+  font-size: 10.5px;
+  font-weight: bold;
+}
+
+.c-styles_asignaciones .field-input,
+.c-styles_asignaciones .field-textarea .text-area,
+.c-styles_asignaciones .field-time-input {
+  background: #0d1526;
+  border-radius: 7px;
+  border-style: solid;
+  border-color: rgba(79,195,255,0.20);
+  border-width: 1px;
+  color: #e6eefc;
+  font-size: 11.5px;
+  padding: 4px 8px 4px 8px;
+}
+
+.c-styles_asignaciones .field-input::placeholder,
+.c-styles_asignaciones .field-textarea .text-area::placeholder,
+.c-styles_asignaciones .field-time-input::placeholder {
+  color: #57708f;
+  opacity: 1;
+}
+
+.c-styles_asignaciones .field-input:focus-within,
+.c-styles_asignaciones .field-time-input:focus-within {
+  border-style: solid;
+  border-color: #4fc3ff;
+  border-width: 1px;
+}
+
+.c-styles_asignaciones .field-textarea {
+  background: transparent;
+}
+
+.c-styles_asignaciones .field-textarea .content {
+  background: #0d1526;
+  border-radius: 8px;
+}
+
+.c-styles_asignaciones .field-textarea .text-area {
+  padding: 0;
+}
+
+.c-styles_asignaciones .field-combo,
+.c-styles_asignaciones .field-date {
+  background: #0d1526;
+  border-radius: 8px;
+  border-style: solid;
+  border-color: rgba(79,195,255,0.20);
+  border-width: 1px;
+}
+
+.c-styles_asignaciones .field-combo .mark,
+.c-styles_asignaciones .field-date .mark {
+  background-color: #4fc3ff;
+}
+
+.c-styles_asignaciones .field-combo .list-cell,
+.c-styles_asignaciones .field-date .text-field {
+  background: transparent;
+  color: #e6eefc;
+  font-size: 11.5px;
+  padding: 4px 8px 4px 8px;
+}
+
+.c-styles_asignaciones .field-combo .list-cell::placeholder,
+.c-styles_asignaciones .field-date .text-field::placeholder {
+  color: #57708f;
+  opacity: 1;
+}
+
+.c-styles_asignaciones .field-combo .arrow-button,
+.c-styles_asignaciones .field-date .arrow-button {
+  background: transparent;
+}
+
+.c-styles_asignaciones .field-combo .arrow,
+.c-styles_asignaciones .field-date .arrow {
+  background: #4fc3ff;
+}
+
+.c-styles_asignaciones .field-combo .combo-box-popup .list-view {
+  background: #0d1526;
+  border-style: solid;
+  border-color: rgba(79,195,255,0.25);
+  border-width: 1px;
+}
+
+.c-styles_asignaciones .field-combo .combo-box-popup .list-cell:hover {
+  background: rgba(79,195,255,0.15);
+}
+
+.c-styles_asignaciones .field-checkbox {
+  color: #9db4d1;
+  font-size: 10.5px;
+}
+
+.c-styles_asignaciones .field-checkbox .box {
+  background: #0d1526;
+  border-radius: 3px;
+  border-style: solid;
+  border-color: rgba(79,195,255,0.35);
+  border-width: 1px;
+}
+
+.c-styles_asignaciones .field-checkbox.selected .mark {
+  background: #4fc3ff;
+}
+
+.c-styles_asignaciones .field-time-box {
+  background: #0d1526;
+  border-radius: 8px;
+  border-style: solid;
+  border-color: rgba(79,195,255,0.20);
+  border-width: 1px;
+}
+
+.c-styles_asignaciones .field-time-box:has-focused-child {
+  border-style: solid;
+  border-color: #4fc3ff;
+  border-width: 1px;
+}
+
+.c-styles_asignaciones .field-time-input {
+  background: transparent;
+}
+
+.c-styles_asignaciones .field-time-icon {
+  padding: 0 10px 0 4px;
+}
+
+.c-styles_asignaciones .icon-stroke-muted {
+  fill: transparent;
+  stroke: #57708f;
+  stroke-width: 1.3;
+}
+
+.c-styles_asignaciones .btn-primary {
+  background: linear-gradient(to right, #1f6fd6, #4fc3ff);
+  border-radius: 8px;
+  color: white;
+  font-size: 12.5px;
+  font-weight: bold;
+  padding: 10px 20px 10px 20px;
+  cursor: pointer;
+}
+
+.c-styles_asignaciones .btn-primary:hover {
+  background: linear-gradient(to right, #2a7ee6, #66cdff);
+}
+
+.c-styles_asignaciones .btn-secondary {
+  background: transparent;
+  border-radius: 8px;
+  border-style: solid;
+  border-color: rgba(157,180,209,0.35);
+  border-width: 1px;
+  color: #9db4d1;
+  font-size: 12.5px;
+  padding: 10px 18px 10px 18px;
+  cursor: pointer;
+}
+
+.c-styles_asignaciones .btn-secondary:hover {
+  background: rgba(157,180,209,0.08);
+}
+
+.c-styles_asignaciones .btn-primary-compact {
+  background: linear-gradient(to right, #1f6fd6, #4fc3ff);
+  border-radius: 7px;
+  color: white;
+  font-size: 11.5px;
+  font-weight: bold;
+  padding: 6px 14px 6px 14px;
+  cursor: pointer;
+}
+
+.c-styles_asignaciones .btn-primary-compact:hover {
+  background: linear-gradient(to right, #2a7ee6, #66cdff);
+}
+
+.c-styles_asignaciones .btn-secondary-compact {
+  background: transparent;
+  border-radius: 7px;
+  border-style: solid;
+  border-color: rgba(157,180,209,0.35);
+  border-width: 1px;
+  color: #9db4d1;
+  font-size: 11.5px;
+  padding: 6px 12px 6px 12px;
+  cursor: pointer;
+}
+
+.c-styles_asignaciones .btn-secondary-compact:hover {
+  background: rgba(157,180,209,0.08);
+}
+
+.c-styles_asignaciones .btn-filter {
+  background: #0d1526;
+  border-radius: 8px;
+  border-style: solid;
+  border-color: rgba(79,195,255,0.20);
+  border-width: 1px;
+  color: #9db4d1;
+  font-size: 12px;
+  padding: 8px 14px 8px 14px;
+  cursor: pointer;
+}
+
+.c-styles_asignaciones .search-input {
+  background: #0d1526;
+  border-radius: 8px;
+  border-style: solid;
+  border-color: rgba(79,195,255,0.20);
+  border-width: 1px;
+  color: #e6eefc;
+  font-size: 12px;
+  padding: 7px 10px 7px 10px;
+  width: 220px;
+}
+
+.c-styles_asignaciones .search-input::placeholder {
+  color: #57708f;
+  opacity: 1;
+}
+
+.c-styles_asignaciones .avail-item-green,
+.c-styles_asignaciones .avail-item-red,
+.c-styles_asignaciones .avail-item-orange,
+.c-styles_asignaciones .avail-item-gray {
+  border-radius: 10px;
+  padding: 6px 10px 6px 10px;
+}
+
+.c-styles_asignaciones .avail-item-green {
+  background: rgba(34,197,94,0.08);
+  border-style: solid;
+  border-color: rgba(34,197,94,0.45);
+  border-width: 1px;
+  box-shadow: 0px 0px 14px 1.75px rgba(34,197,94,0.30);
+}
+
+.c-styles_asignaciones .avail-item-red {
+  background: rgba(239,68,68,0.08);
+  border-style: solid;
+  border-color: rgba(239,68,68,0.45);
+  border-width: 1px;
+  box-shadow: 0px 0px 14px 1.75px rgba(239,68,68,0.30);
+}
+
+.c-styles_asignaciones .avail-item-orange {
+  background: rgba(245,158,11,0.08);
+  border-style: solid;
+  border-color: rgba(245,158,11,0.45);
+  border-width: 1px;
+  box-shadow: 0px 0px 14px 1.75px rgba(245,158,11,0.30);
+}
+
+.c-styles_asignaciones .avail-item-gray {
+  background: rgba(148,163,184,0.08);
+  border-style: solid;
+  border-color: rgba(148,163,184,0.40);
+  border-width: 1px;
+  box-shadow: 0px 0px 14px 1.75px rgba(148,163,184,0.25);
+}
+
+.c-styles_asignaciones .avail-icon-green,
+.c-styles_asignaciones .avail-icon-red,
+.c-styles_asignaciones .avail-icon-orange,
+.c-styles_asignaciones .avail-icon-gray {
+  border-radius: 8px;
+  min-width: 26px;
+  min-height: 26px;
+  max-width: 26px;
+  max-height: 26px;
+}
+
+.c-styles_asignaciones .avail-icon-green {
+  background: rgba(34,197,94,0.18);
+  box-shadow: 0px 0px 8px 1.6px rgba(34,197,94,0.55);
+}
+
+.c-styles_asignaciones .avail-icon-red {
+  background: rgba(239,68,68,0.18);
+  box-shadow: 0px 0px 8px 1.6px rgba(239,68,68,0.55);
+}
+
+.c-styles_asignaciones .avail-icon-orange {
+  background: rgba(245,158,11,0.18);
+  box-shadow: 0px 0px 8px 1.6px rgba(245,158,11,0.55);
+}
+
+.c-styles_asignaciones .avail-icon-gray {
+  background: rgba(148,163,184,0.18);
+  box-shadow: 0px 0px 8px 1.6px rgba(148,163,184,0.45);
+}
+
+.c-styles_asignaciones .icon-stroke-green-thick {
+  fill: transparent;
+  stroke: #22c55e;
+  stroke-width: 2.0;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.c-styles_asignaciones .icon-stroke-red {
+  fill: transparent;
+  stroke: #ef4444;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+}
+
+.c-styles_asignaciones .icon-stroke-orange {
+  fill: transparent;
+  stroke: #f59e0b;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+}
+
+.c-styles_asignaciones .icon-stroke-gray {
+  fill: transparent;
+  stroke: #94a3b8;
+  stroke-width: 1.8;
+}
+
+.c-styles_asignaciones .avail-number-green {
+  color: #22c55e;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.c-styles_asignaciones .avail-number-red {
+  color: #ef4444;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.c-styles_asignaciones .avail-number-orange {
+  color: #f59e0b;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.c-styles_asignaciones .avail-number-gray {
+  color: #94a3b8;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.c-styles_asignaciones .avail-label {
+  color: #e6eefc;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.c-styles_asignaciones .avail-sub {
+  color: #7590b0;
+  font-size: 10px;
+}
+
+.c-styles_asignaciones .asig-table {
+  background: transparent;
+  padding: 0;
+}
+
+.c-styles_asignaciones .asig-table .column-header-background {
+  background: #0a1120;
+  border-radius: 8px 8px 0 0;
+}
+
+.c-styles_asignaciones .asig-table .column-header,
+.c-styles_asignaciones .asig-table .filler {
+  background: transparent;
+  border-style: solid;
+  border-color: transparent transparent rgba(79,195,255,0.12) transparent;
+  border-width: 0 0 1px 0;
+}
+
+.c-styles_asignaciones .asig-table .column-header .label {
+  color: #7590b0;
+  font-size: 10px;
+  font-weight: bold;
+  padding: 6px 4px 6px 4px;
+}
+
+.c-styles_asignaciones .asig-table .column-header {
+  padding: 0 2px 0 2px;
+}
+
+.c-styles_asignaciones .asig-table .table-row-cell {
+  background: #0d1526;
+  border-style: solid;
+  border-color: transparent transparent rgba(79,195,255,0.08) transparent;
+  border-width: 0 0 1px 0;
+}
+
+.c-styles_asignaciones .asig-table .table-row-cell:nth-child(odd) {
+  background: #0a1120;
+}
+
+.c-styles_asignaciones .asig-table .table-row-cell.selected {
+  background: rgba(79,195,255,0.14);
+}
+
+.c-styles_asignaciones .asig-table .table-cell {
+  color: #cfe0f5;
+  font-size: 11px;
+  padding: 7px 6px 7px 6px;
+}
+
+.c-styles_asignaciones .asig-table .table-cell.fx-hbox {
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.c-styles_asignaciones .asig-table .table-cell.fx-vbox {
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.c-styles_asignaciones .asig-table .table-cell.fx-stack {
+  justify-items: start;
+  align-items: center;
+}
+
+.c-styles_asignaciones .asig-table .table-cell.fx-labeled {
+  justify-content: flex-start;
+  align-items: center;
+  text-align: left;
+}
+
+.c-styles_asignaciones .asig-table .placeholder .label,
+.c-styles_asignaciones .asig-table-placeholder {
+  color: #57708f;
+  font-size: 12.5px;
+  font-weight: bold;
+}
+
+.c-styles_asignaciones .tag-profesor {
+  color: #4fc3ff;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.c-styles_asignaciones .tag-administrativo {
+  color: #a855f7;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.c-styles_asignaciones .tag-alumno {
+  color: #22c55e;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.c-styles_asignaciones .tag-otro {
+  color: #f59e0b;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.c-styles_asignaciones .badge-confirmada,
+.c-styles_asignaciones .badge-pendiente,
+.c-styles_asignaciones .badge-cancelada {
+  border-radius: 20px;
+  font-size: 10.5px;
+  font-weight: bold;
+  padding: 3px 10px 3px 10px;
+}
+
+.c-styles_asignaciones .badge-confirmada {
+  background: rgba(34,197,94,0.18);
+  color: #22c55e;
+}
+
+.c-styles_asignaciones .badge-pendiente {
+  background: rgba(245,158,11,0.18);
+  color: #f59e0b;
+}
+
+.c-styles_asignaciones .badge-cancelada {
+  background: rgba(239,68,68,0.18);
+  color: #ef4444;
+}
+
+.c-styles_asignaciones .badge-disponible,
+.c-styles_asignaciones .badge-ocupado,
+.c-styles_asignaciones .badge-mantenimiento,
+.c-styles_asignaciones .badge-cancelado {
+  border-radius: 20px;
+  font-size: 10.5px;
+  font-weight: bold;
+  padding: 3px 10px 3px 10px;
+}
+
+.c-styles_asignaciones .badge-disponible {
+  background: rgba(34,197,94,0.18);
+  color: #22c55e;
+}
+
+.c-styles_asignaciones .badge-ocupado {
+  background: rgba(239,68,68,0.18);
+  color: #ef4444;
+}
+
+.c-styles_asignaciones .badge-mantenimiento {
+  background: rgba(245,158,11,0.18);
+  color: #f59e0b;
+}
+
+.c-styles_asignaciones .badge-cancelado {
+  background: rgba(148,163,184,0.18);
+  color: #94a3b8;
+}
+
+.c-styles_asignaciones .table-action-btn {
+  background: transparent;
+  color: #7590b0;
+  font-size: 12px;
+  padding: 3px 6px 3px 6px;
+  cursor: pointer;
+}
+
+.c-styles_asignaciones .table-action-btn:hover {
+  color: #4fc3ff;
+}
+
+.c-styles_asignaciones .table-action-btn-danger:hover {
+  color: #ef4444;
+}
+
+.c-styles_asignaciones .asig-pagination .pagination-control .button {
+  background: #0a1120;
+  border-radius: 6px;
+  border-style: solid;
+  border-color: rgba(79,195,255,0.18);
+  border-width: 1px;
+  color: #9db4d1;
+}
+
+.c-styles_asignaciones .asig-pagination .number-button {
+  background: #0a1120;
+  border-radius: 6px;
+  border-style: solid;
+  border-color: rgba(79,195,255,0.18);
+  border-width: 1px;
+  color: #9db4d1;
+}
+
+.c-styles_asignaciones .asig-pagination .number-button.selected {
+  background: linear-gradient(to right, #1f6fd6, #4fc3ff);
+  color: white;
+}
+
+/* --------------------------------------------------------- ajustes de legibilidad */
+.c-styles_asignaciones .field-label {
+  white-space: normal;
+  line-height: 1.2;
+}
+
+.c-styles_asignaciones .field-input {
+  min-height: 28px;
+}
+
+/* Encabezado "Disponibilidad de espacios": el enlace queda a la derecha */
+.c-styles_asignaciones .Lasignaciones_20 {
+  width: 100%;
+  gap: 8px;
+}
+
+.c-styles_asignaciones [data-id="lblVerMasDisponibilidad"] {
+  margin-left: auto;
+  white-space: nowrap;
+}
+
+/* En pantallas angostas el formulario y la disponibilidad se apilan para que
+   las cuatro columnas de campos conserven un ancho util. */
+@media (max-width: 1200px) {
+  .c-styles_asignaciones .Lasignaciones_34 {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 8px 20px 4px;
+  }
+
+  .c-styles_asignaciones .Lasignaciones_28,
+  .c-styles_asignaciones .Lasignaciones_33 {
+    flex: 1 1 auto;
+    width: 100%;
+    max-width: none;
+  }
+}

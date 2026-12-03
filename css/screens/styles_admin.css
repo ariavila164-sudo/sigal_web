@@ -1,0 +1,175 @@
+.s-admin .admin-card,
+.s-admin.admin-card {
+  background-color: #0b0f24;
+  border-radius: 22px;
+  border-color: rgba(79, 195, 255, 0.25);
+  border-style: solid;
+  border-width: 1px;
+  filter: drop-shadow(0px 10px 20px rgba(0,0,0,0.6));
+  font-family: "Segoe UI", "Century Gothic", sans-serif;
+}
+
+.s-admin .admin-icon-box,
+.s-admin.admin-icon-box {
+  background-color: rgba(59, 130, 246, 0.12);
+  border-radius: 50%;
+  border-color: linear-gradient(to bottom right, #3b82f6, #7c3aed);
+  border-style: solid;
+  border-width: 2px;
+  min-width: 76px;
+  min-height: 76px;
+  max-width: 76px;
+  max-height: 76px;
+  --h: center;
+  --v: center;
+}
+
+.s-admin .admin-title,
+.s-admin.admin-title {
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.s-admin .admin-subtitle,
+.s-admin.admin-subtitle {
+  color: rgba(255,255,255,0.55);
+  font-size: 13px;
+}
+
+.s-admin .field-label,
+.s-admin.field-label {
+  color: rgba(255,255,255,0.85);
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.s-admin .input-box,
+.s-admin.input-box {
+  background-color: rgba(255,255,255,0.03);
+  border-radius: 12px;
+  border-color: rgba(255,255,255,0.15);
+  border-style: solid;
+  border-width: 1px;
+  padding: 6px 16px 6px 16px;
+  min-height: 52px;
+}
+
+.s-admin .input-box:focus-within,
+.s-admin.input-box:focus-within {
+  border-color: #3b82f6;
+  border-style: solid;
+}
+
+.s-admin .input-icon,
+.s-admin.input-icon {
+  font-size: 14px;
+  opacity: 0.85;
+}
+
+.s-admin .input-field,
+.s-admin.input-field {
+  background-color: transparent;
+  color: white;
+  font-size: 14px;
+  padding: 8px 0 8px 0;
+}
+
+.s-admin .input-field::placeholder,
+.s-admin.input-field::placeholder {
+  color: rgba(255,255,255,0.35);
+}
+
+.s-admin .input-field:focus,
+.s-admin.input-field:focus {
+  background-color: transparent;
+}
+
+.s-admin .input-eye-btn,
+.s-admin.input-eye-btn {
+  background-color: transparent;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.s-admin .icon-eye,
+.s-admin.icon-eye {
+  background-color: rgba(255,255,255,0.6);
+  -webkit-mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='1 4.5 22 15'><path d='M12 4.5C7 4.5 2.7 7.6 1 12c1.7 4.4 6 7.5 11 7.5s9.3-3.1 11-7.5C21.3 7.6 17 4.5 12 4.5zM12 17a5 5 0 110-10 5 5 0 010 10z'/></svg>") center/contain no-repeat;
+  mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='1 4.5 22 15'><path d='M12 4.5C7 4.5 2.7 7.6 1 12c1.7 4.4 6 7.5 11 7.5s9.3-3.1 11-7.5C21.3 7.6 17 4.5 12 4.5zM12 17a5 5 0 110-10 5 5 0 010 10z'/></svg>") center/contain no-repeat;
+}
+
+.s-admin .icon-eye-slash-line,
+.s-admin.icon-eye-slash-line {
+  stroke: rgba(255,255,255,0.7);
+  stroke-width: 1.4;
+}
+
+.s-admin .icon-lock,
+.s-admin.icon-lock {
+  background-color: rgba(255,255,255,0.85);
+  -webkit-mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='4 1 16 20'><path d='M6 10V7a6 6 0 1112 0v3h1a1 1 0 011 1v9a1 1 0 01-1 1H5a1 1 0 01-1-1v-9a1 1 0 011-1h1zm2 0h8V7a4 4 0 00-8 0v3z'/></svg>") center/contain no-repeat;
+  mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='4 1 16 20'><path d='M6 10V7a6 6 0 1112 0v3h1a1 1 0 011 1v9a1 1 0 01-1 1H5a1 1 0 01-1-1v-9a1 1 0 011-1h1zm2 0h8V7a4 4 0 00-8 0v3z'/></svg>") center/contain no-repeat;
+}
+
+.s-admin .icon-sm,
+.s-admin.icon-sm {
+  min-width: 16px;
+  min-height: 16px;
+  max-width: 16px;
+  max-height: 16px;
+}
+
+.s-admin .icon-md,
+.s-admin.icon-md {
+  min-width: 30px;
+  min-height: 30px;
+  max-width: 30px;
+  max-height: 30px;
+}
+
+.s-admin .icon-muted,
+.s-admin.icon-muted {
+  opacity: 0.75;
+}
+
+.s-admin .admin-btn-primary,
+.s-admin.admin-btn-primary {
+  background-image: linear-gradient(to right, #2563eb, #7c3aed);
+  border-radius: 12px;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  filter: drop-shadow(0px 6px 11px rgba(99,102,241,0.55));
+}
+
+.s-admin .admin-btn-primary:hover,
+.s-admin.admin-btn-primary:hover {
+  background-image: linear-gradient(to right, #3b82f6, #8b5cf6);
+}
+
+.s-admin .admin-btn-primary:active,
+.s-admin.admin-btn-primary:active {
+  background-image: linear-gradient(to right, #1d4ed8, #6d28d9);
+}
+
+.s-admin .admin-btn-secondary,
+.s-admin.admin-btn-secondary {
+  background-color: rgba(255,255,255,0.04);
+  border-radius: 12px;
+  border-color: rgba(255,255,255,0.18);
+  border-style: solid;
+  border-width: 1px;
+  color: rgba(255,255,255,0.85);
+  font-size: 14.5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.s-admin .admin-btn-secondary:hover,
+.s-admin.admin-btn-secondary:hover {
+  background-color: rgba(255,255,255,0.09);
+  border-color: rgba(255,255,255,0.32);
+  border-style: solid;
+}

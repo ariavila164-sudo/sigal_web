@@ -1,0 +1,381 @@
+.fx-themeroot {
+  background-color: transparent;
+  font-family: "Segoe UI", "Century Gothic", sans-serif;
+}
+
+.s-login-legacy .bg-overlay,
+.s-login-legacy.bg-overlay {
+  fill: linear-gradient(to bottom right, rgba(3,6,18,0.86) 0%, rgba(8,4,28,0.80) 100%);
+}
+
+.s-login-legacy .navbar,
+.s-login-legacy.navbar {
+  background-color: rgba(6,10,25,0.55);
+  border-color: transparent transparent rgba(140,170,255,0.15) transparent;
+  border-style: solid;
+  border-width: 0 0 1px 0;
+}
+
+.s-login-legacy .brand-label,
+.s-login-legacy.brand-label {
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.s-login-legacy .nav-link,
+.s-login-legacy.nav-link {
+  color: #b7c3e0;
+  font-size: 14px;
+  border-color: transparent;
+  border-style: solid;
+  border-width: 1px;
+  text-decoration: none;
+}
+
+.s-login-legacy .nav-link:hover,
+.s-login-legacy.nav-link:hover {
+  color: #6fd3ff;
+}
+
+.s-login-legacy .nav-link-active,
+.s-login-legacy.nav-link-active {
+  color: white;
+  font-size: 14px;
+  border-color: transparent transparent #a259ff transparent;
+  border-style: solid;
+  border-width: 0 0 2px 0;
+  text-decoration: none;
+}
+
+.s-login-legacy .chip,
+.s-login-legacy.chip {
+  background-color: rgba(20,26,50,0.65);
+  border-radius: 10px;
+  border-color: rgba(120,150,255,0.25);
+  border-style: solid;
+  border-width: 1px;
+  padding: 8px 14px 8px 14px;
+}
+
+.s-login-legacy .chip-icon,
+.s-login-legacy.chip-icon {
+  font-size: 18px;
+}
+
+.s-login-legacy .chip-title,
+.s-login-legacy.chip-title {
+  color: white;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.s-login-legacy .chip-sub,
+.s-login-legacy.chip-sub {
+  color: #8fa0c9;
+  font-size: 10px;
+}
+
+.s-login-legacy .hero-title,
+.s-login-legacy.hero-title {
+  color: white;
+  font-size: 42px;
+  font-weight: bold;
+}
+
+.s-login-legacy .hero-subtitle,
+.s-login-legacy.hero-subtitle {
+  color: #e4e9f7;
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.s-login-legacy .hero-subtitle-accent,
+.s-login-legacy.hero-subtitle-accent {
+  color: #6fd3ff;
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  filter: drop-shadow(0px 0px 6px #4fc3ff);
+}
+
+.s-login-legacy .hero-divider,
+.s-login-legacy.hero-divider {
+  background-image: linear-gradient(to right, #4fc3ff 0%, #a259ff 100%);
+  border-radius: 4px;
+}
+
+.s-login-legacy .hero-desc,
+.s-login-legacy.hero-desc {
+  color: #b7c3e0;
+  font-size: 14px;
+}
+
+.s-login-legacy .btn-primary,
+.s-login-legacy.btn-primary {
+  background-image: linear-gradient(to right, #7b2ff7 0%, #a259ff 100%);
+  border-radius: 12px;
+  padding: 0 22px 0 22px;
+  cursor: pointer;
+  filter: drop-shadow(0px 4px 9px rgba(162,89,255,0.55));
+}
+
+.s-login-legacy .btn-primary:hover,
+.s-login-legacy.btn-primary:hover {
+  background-image: linear-gradient(to right, #8e3ffc 0%, #b56bff 100%);
+  filter: drop-shadow(0px 6px 12px rgba(162,89,255,0.85));
+  transform: scaleX(1.03) scaleY(1.03);
+}
+
+.s-login-legacy .btn-primary:active,
+.s-login-legacy.btn-primary:active {
+  transform: scaleX(0.98) scaleY(0.98);
+}
+
+.s-login-legacy .btn-secondary,
+.s-login-legacy.btn-secondary {
+  background-color: rgba(20,30,55,0.65);
+  border-radius: 12px;
+  border-color: #2fb8ff;
+  border-style: solid;
+  border-width: 1.4px;
+  padding: 0 22px 0 22px;
+  cursor: pointer;
+  filter: drop-shadow(0px 3px 7px rgba(47,184,255,0.35));
+}
+
+.s-login-legacy .btn-secondary:hover,
+.s-login-legacy.btn-secondary:hover {
+  background-color: rgba(47,184,255,0.15);
+  filter: drop-shadow(0px 5px 10px rgba(47,184,255,0.65));
+  transform: scaleX(1.03) scaleY(1.03);
+}
+
+.s-login-legacy .btn-secondary:active,
+.s-login-legacy.btn-secondary:active {
+  transform: scaleX(0.98) scaleY(0.98);
+}
+
+.s-login-legacy .btn-icon-box,
+.s-login-legacy.btn-icon-box {
+  background-color: rgba(255,255,255,0.18);
+  border-radius: 10px;
+  min-width: 36px;
+  min-height: 36px;
+  max-width: 36px;
+  max-height: 36px;
+}
+
+.s-login-legacy .btn-icon,
+.s-login-legacy.btn-icon {
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.s-login-legacy .btn-icon-box-outline,
+.s-login-legacy.btn-icon-box-outline {
+  background-color: rgba(47,184,255,0.15);
+  border-radius: 10px;
+  min-width: 36px;
+  min-height: 36px;
+  max-width: 36px;
+  max-height: 36px;
+}
+
+.s-login-legacy .btn-icon-outline,
+.s-login-legacy.btn-icon-outline {
+  font-size: 15px;
+}
+
+.s-login-legacy .btn-chevron,
+.s-login-legacy.btn-chevron {
+  color: rgba(255,255,255,0.55);
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.s-login-legacy .btn-title,
+.s-login-legacy.btn-title {
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.s-login-legacy .btn-sub,
+.s-login-legacy.btn-sub {
+  color: rgba(255,255,255,0.75);
+  font-size: 10px;
+}
+
+.s-login-legacy .sidebar,
+.s-login-legacy.sidebar {
+  padding: 20px 30px 20px 0;
+}
+
+.s-login-legacy .card,
+.s-login-legacy.card {
+  background-color: rgba(15,20,40,0.65);
+  border-radius: 14px;
+  border-color: rgba(120,150,255,0.20);
+  border-style: solid;
+  border-width: 1px;
+  padding: 16px;
+}
+
+.s-login-legacy .card-title,
+.s-login-legacy.card-title {
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.s-login-legacy .placeholder-text,
+.s-login-legacy.placeholder-text {
+  color: #8fa0c9;
+  font-size: 11px;
+}
+
+.s-login-legacy .cal-weekday,
+.s-login-legacy.cal-weekday {
+  color: #6c7aa0;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.s-login-legacy .cal-day,
+.s-login-legacy.cal-day {
+  color: #d6ddf2;
+  font-size: 12.5px;
+  padding: 6px;
+  border-radius: 50%;
+  min-width: 26px;
+  --h: center;
+  --v: center;
+}
+
+.s-login-legacy .cal-day:hover,
+.s-login-legacy.cal-day:hover {
+  background-color: rgba(120,150,255,0.15);
+  cursor: pointer;
+}
+
+.s-login-legacy .cal-day-today,
+.s-login-legacy.cal-day-today {
+  background-image: linear-gradient(to right, #7b2ff7 0%, #a259ff 100%);
+  color: white;
+  font-size: 12.5px;
+  font-weight: bold;
+  padding: 6px;
+  border-radius: 50%;
+  min-width: 26px;
+  --h: center;
+  --v: center;
+  filter: drop-shadow(0px 0px 5px rgba(162,89,255,0.65));
+}
+
+.s-login-legacy .cal-nav-btn,
+.s-login-legacy.cal-nav-btn {
+  background-color: transparent;
+  color: #8fa0c9;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.s-login-legacy .cal-nav-btn:hover,
+.s-login-legacy.cal-nav-btn:hover {
+  color: #6fd3ff;
+}
+
+.s-login-legacy .asignacion-row,
+.s-login-legacy.asignacion-row {
+  background-color: rgba(30,38,68,0.55);
+  border-radius: 10px;
+  padding: 10px 12px 10px 12px;
+}
+
+.s-login-legacy .asignacion-name,
+.s-login-legacy.asignacion-name {
+  color: white;
+  font-size: 12.5px;
+  font-weight: bold;
+}
+
+.s-login-legacy .asignacion-time,
+.s-login-legacy.asignacion-time {
+  color: #8fa0c9;
+  font-size: 11px;
+}
+
+.s-login-legacy .badge-confirmed,
+.s-login-legacy.badge-confirmed {
+  background-color: rgba(46,204,113,0.18);
+  color: #4ee08a;
+  border-radius: 8px;
+  padding: 3px 10px 3px 10px;
+  font-size: 10px;
+  font-weight: bold;
+}
+
+.s-login-legacy .badge-pending,
+.s-login-legacy.badge-pending {
+  background-color: rgba(255,180,60,0.18);
+  color: #ffb84c;
+  border-radius: 8px;
+  padding: 3px 10px 3px 10px;
+  font-size: 10px;
+  font-weight: bold;
+}
+
+.s-login-legacy .footer-box,
+.s-login-legacy.footer-box {
+  background-color: rgba(4,7,18,0.35);
+}
+
+.s-login-legacy .quote-card,
+.s-login-legacy.quote-card {
+  background-color: rgba(15,20,40,0.6);
+  border-radius: 14px;
+  border-color: rgba(120,150,255,0.2);
+  border-style: solid;
+  border-width: 1px;
+  padding: 16px 22px 16px 22px;
+}
+
+.s-login-legacy .quote-mark,
+.s-login-legacy.quote-mark {
+  color: #a259ff;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.s-login-legacy .quote-text,
+.s-login-legacy.quote-text {
+  color: #dbe2f5;
+  font-size: 13px;
+  font-style: italic;
+}
+
+.s-login-legacy .quote-author,
+.s-login-legacy.quote-author {
+  color: #8fa0c9;
+  font-size: 11px;
+}
+
+.s-login-legacy .dot,
+.s-login-legacy.dot {
+  fill: rgba(255,255,255,0.25);
+}
+
+.s-login-legacy .dot-active,
+.s-login-legacy.dot-active {
+  fill: #a259ff;
+}
+
+.s-login-legacy .footer-text,
+.s-login-legacy.footer-text {
+  color: #6c7aa0;
+  font-size: 11px;
+}

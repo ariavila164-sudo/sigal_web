@@ -1,0 +1,374 @@
+.s-login .icon-user,
+.s-login.icon-user {
+  -webkit-mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><path d='M256 288c79.5 0 144-64.5 144-144S335.5 0 256 0 112 64.5 112 144s64.5 144 144 144zm128 32h-8.5c-36 17-76 27-119.5 27s-83.5-10-119.5-27H128C57.3 320 0 377.3 0 448v16c0 26.5 21.5 48 48 48h416c26.5 0 48-21.5 48-48v-16c0-70.7-57.3-128-128-128z'/></svg>") center/contain no-repeat;
+  mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><path d='M256 288c79.5 0 144-64.5 144-144S335.5 0 256 0 112 64.5 112 144s64.5 144 144 144zm128 32h-8.5c-36 17-76 27-119.5 27s-83.5-10-119.5-27H128C57.3 320 0 377.3 0 448v16c0 26.5 21.5 48 48 48h416c26.5 0 48-21.5 48-48v-16c0-70.7-57.3-128-128-128z'/></svg>") center/contain no-repeat;
+  /* -fx-scale-shape: true */
+}
+
+.s-login .icon-lock,
+.s-login.icon-lock {
+  -webkit-mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 448 512'><path d='M400 224h-24v-72C376 68.2 307.8 0 224 0S72 68.2 72 152v72H48c-26.5 0-48 21.5-48 48v192c0 26.5 21.5 48 48 48h352c26.5 0 48-21.5 48-48V272c0-26.5-21.5-48-48-48zM224 400c-22.1 0-40-17.9-40-40s17.9-40 40-40 40 17.9 40 40-17.9 40-40 40zm104-176H120v-72c0-57.3 46.7-104 104-104s104 46.7 104 104v72z'/></svg>") center/contain no-repeat;
+  mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 448 512'><path d='M400 224h-24v-72C376 68.2 307.8 0 224 0S72 68.2 72 152v72H48c-26.5 0-48 21.5-48 48v192c0 26.5 21.5 48 48 48h352c26.5 0 48-21.5 48-48V272c0-26.5-21.5-48-48-48zM224 400c-22.1 0-40-17.9-40-40s17.9-40 40-40 40 17.9 40 40-17.9 40-40 40zm104-176H120v-72c0-57.3 46.7-104 104-104s104 46.7 104 104v72z'/></svg>") center/contain no-repeat;
+  /* -fx-scale-shape: true */
+}
+
+.s-login .icon-eye,
+.s-login.icon-eye {
+  -webkit-mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0.0 64 576.0 384'><path d='M572.52 241.4C518.29 135.59 410.93 64 288 64S57.68 135.64 3.48 241.41a32.35 32.35 0 0 0 0 29.19C57.71 376.41 165.07 448 288 448s230.32-71.64 284.52-177.41a32.35 32.35 0 0 0 0-29.19zM288 400a144 144 0 1 1 144-144 144.17 144.17 0 0 1-144 144zm0-240a95.31 95.31 0 0 0-25.31 3.79 47.85 47.85 0 0 1-66.9 66.9A95.78 95.78 0 1 0 288 160z'/></svg>") center/contain no-repeat;
+  mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0.0 64 576.0 384'><path d='M572.52 241.4C518.29 135.59 410.93 64 288 64S57.68 135.64 3.48 241.41a32.35 32.35 0 0 0 0 29.19C57.71 376.41 165.07 448 288 448s230.32-71.64 284.52-177.41a32.35 32.35 0 0 0 0-29.19zM288 400a144 144 0 1 1 144-144 144.17 144.17 0 0 1-144 144zm0-240a95.31 95.31 0 0 0-25.31 3.79 47.85 47.85 0 0 1-66.9 66.9A95.78 95.78 0 1 0 288 160z'/></svg>") center/contain no-repeat;
+  /* -fx-scale-shape: true */
+}
+
+.s-login .icon-building,
+.s-login.icon-building {
+  -webkit-mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 32 480 448'><path d='M436.5 32h-393C19.5 32 0 51.5 0 75.5v385C0 460.5 19.5 480 43.5 480h393c24 0 43.5-19.5 43.5-43.5v-385C480 51.5 460.5 32 436.5 32zM192 432h-96v-64h96zm0-128h-96v-64h96zm0-128h-96V112h96zm128 256h-96v-64h96zm0-128h-96v-64h96zm0-128h-96V112h96zm128 256h-96v-64h96zm0-128h-96v-64h96zm0-128h-96V112h96z'/></svg>") center/contain no-repeat;
+  mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 32 480 448'><path d='M436.5 32h-393C19.5 32 0 51.5 0 75.5v385C0 460.5 19.5 480 43.5 480h393c24 0 43.5-19.5 43.5-43.5v-385C480 51.5 460.5 32 436.5 32zM192 432h-96v-64h96zm0-128h-96v-64h96zm0-128h-96V112h96zm128 256h-96v-64h96zm0-128h-96v-64h96zm0-128h-96V112h96zm128 256h-96v-64h96zm0-128h-96v-64h96zm0-128h-96V112h96z'/></svg>") center/contain no-repeat;
+  /* -fx-scale-shape: true */
+}
+
+.s-login .icon-eye-slash-line,
+.s-login.icon-eye-slash-line {
+  stroke: #93a0c4;
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+.s-login .icon-tiny,
+.s-login.icon-tiny {
+  min-width: 11px;
+  min-height: 11px;
+  max-width: 11px;
+  max-height: 11px;
+}
+
+.s-login .icon-sm,
+.s-login.icon-sm {
+  min-width: 16px;
+  min-height: 16px;
+  max-width: 16px;
+  max-height: 16px;
+}
+
+.s-login .icon-md,
+.s-login.icon-md {
+  min-width: 20px;
+  min-height: 20px;
+  max-width: 20px;
+  max-height: 20px;
+}
+
+.s-login .icon-lg,
+.s-login.icon-lg {
+  min-width: 28px;
+  min-height: 28px;
+  max-width: 28px;
+  max-height: 28px;
+}
+
+.s-login .icon-muted,
+.s-login.icon-muted {
+  background-color: #93a0c4;
+}
+
+.s-login .icon-white,
+.s-login.icon-white {
+  background-color: white;
+}
+
+.s-login .icon-accent,
+.s-login.icon-accent {
+  background-color: #4fa3ff;
+}
+
+.s-login .login-root,
+.s-login.login-root {
+  background-image: radial-gradient(circle at 30% 20%, #101a3d, #050814);
+  font-family: "Segoe UI", "Century Gothic", sans-serif;
+}
+
+.s-login .login-card,
+.s-login.login-card {
+  background-color: #070c22;
+  border-radius: 26px;
+  border-color: rgba(130,180,255,0.60);
+  border-style: solid;
+  border-width: 1.6px;
+  filter: drop-shadow(0px 22px 27.5px rgba(0,0,0,0.65));
+}
+
+.s-login .login-left,
+.s-login.login-left {
+  background-color: #0a1330;
+  background-image: url("../../assets/campus_login.jpg");
+  background-size: cover;
+  background-position: center center;
+  border-radius: 26px 0 0 26px;
+}
+
+.s-login .login-left-overlay,
+.s-login.login-left-overlay {
+  background-image: linear-gradient(to bottom, rgba(6,14,45,0.80) 0%, rgba(8,10,35,0.72) 45%, rgba(5,8,28,0.90) 100%);
+  border-radius: 26px 0 0 26px;
+}
+
+.s-login .login-tagline,
+.s-login.login-tagline {
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+  filter: drop-shadow(0px 2px 3px rgba(0,0,0,0.6));
+}
+
+.s-login .login-divider,
+.s-login.login-divider {
+  background-image: linear-gradient(to right, #4fc3ff 0%, #a259ff 100%);
+  border-radius: 4px;
+}
+
+.s-login .login-info-chip,
+.s-login.login-info-chip {
+  background-color: rgba(10,18,45,0.72);
+  border-radius: 14px;
+  border-color: rgba(120,150,255,0.25);
+  border-style: solid;
+  border-width: 1px;
+  padding: 14px 18px 14px 14px;
+}
+
+.s-login .login-info-icon-box,
+.s-login.login-info-icon-box {
+  background-color: #2f6bff;
+  border-radius: 50%;
+  min-width: 42px;
+  min-height: 42px;
+  max-width: 42px;
+  max-height: 42px;
+}
+
+.s-login .login-info-icon,
+.s-login.login-info-icon {
+  font-size: 18px;
+}
+
+.s-login .login-info-text,
+.s-login.login-info-text {
+  color: #dbe2f5;
+  font-size: 12.5px;
+}
+
+.s-login .login-utng-brand,
+.s-login.login-utng-brand {
+  color: #4fa3ff;
+  font-size: 20px;
+  font-weight: bold;
+  font-style: italic;
+}
+
+.s-login .login-utng-sep,
+.s-login.login-utng-sep {
+  background-color: rgba(150,170,220,0.35);
+}
+
+.s-login .login-utng-text,
+.s-login.login-utng-text {
+  color: #c7cfe8;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+.s-login .login-right,
+.s-login.login-right {
+  background-color: #0b1330;
+  border-radius: 0 26px 26px 0;
+}
+
+.s-login .login-avatar-box,
+.s-login.login-avatar-box {
+  background-color: rgba(80,130,255,0.15);
+  border-color: #4fa3ff;
+  border-style: solid;
+  border-width: 1.6px;
+  border-radius: 50%;
+  min-width: 62px;
+  min-height: 62px;
+  max-width: 62px;
+  max-height: 62px;
+  filter: drop-shadow(0px 0px 8px rgba(79,163,255,0.45));
+}
+
+.s-login .login-avatar-icon,
+.s-login.login-avatar-icon {
+  font-size: 24px;
+}
+
+.s-login .login-title,
+.s-login.login-title {
+  color: white;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.s-login .login-subtitle,
+.s-login.login-subtitle {
+  color: #93a0c4;
+  font-size: 13.5px;
+}
+
+.s-login .field-label,
+.s-login.field-label {
+  color: #e4e9f7;
+  font-size: 13.5px;
+  font-weight: bold;
+}
+
+.s-login .input-box,
+.s-login.input-box {
+  background-color: rgba(15,22,50,0.85);
+  border-radius: 12px;
+  border-color: rgba(120,150,255,0.30);
+  border-style: solid;
+  border-width: 1px;
+  padding: 4px 16px 4px 16px;
+  min-height: 52px;
+  box-shadow: inset 0px 2px 4px rgba(0,0,0,0.35);
+}
+
+.s-login .input-box:hover,
+.s-login.input-box:hover {
+  border-color: rgba(120,170,255,0.60);
+  border-style: solid;
+}
+
+.s-login .input-box-focused,
+.s-login.input-box-focused {
+  border-color: #4fa3ff;
+  border-style: solid;
+  border-width: 1px;
+  filter: drop-shadow(0px 0px 8px rgba(79,163,255,0.45));
+}
+
+.s-login .input-icon,
+.s-login.input-icon {
+  font-size: 15px;
+  opacity: 0.85;
+}
+
+.s-login .input-field,
+.s-login.input-field {
+  background-color: transparent;
+  color: #eef1fb;
+  font-size: 13.5px;
+  padding: 10px 0 10px 0;
+}
+
+.s-login .input-field::placeholder,
+.s-login.input-field::placeholder {
+  color: #6c7aa0;
+}
+
+.s-login .input-field:focus,
+.s-login.input-field:focus {
+  background-color: transparent;
+}
+
+.s-login .input-eye-btn,
+.s-login.input-eye-btn {
+  background-color: transparent;
+  color: #8fa0c9;
+  font-size: 15px;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.s-login .input-eye-btn:hover,
+.s-login.input-eye-btn:hover {
+  color: #6fd3ff;
+}
+
+.s-login .login-checkbox,
+.s-login.login-checkbox {
+  color: #c7cfe8;
+  font-size: 12.5px;
+}
+
+.s-login .login-forgot-link,
+.s-login.login-forgot-link {
+  color: #6fb8ff;
+  font-size: 12.5px;
+  border-color: transparent;
+  border-style: solid;
+  border-width: 1px;
+}
+
+.s-login .login-forgot-link:hover,
+.s-login.login-forgot-link:hover {
+  color: #a0d4ff;
+}
+
+.s-login .login-submit-btn,
+.s-login.login-submit-btn {
+  background-image: linear-gradient(to right, #2f6bff 0%, #7b2ff7 100%);
+  border-radius: 12px;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  filter: drop-shadow(0px 8px 12px rgba(90,60,240,0.55));
+}
+
+.s-login .login-submit-btn:hover,
+.s-login.login-submit-btn:hover {
+  background-image: linear-gradient(to right, #4380ff 0%, #9046ff 100%);
+  filter: drop-shadow(0px 6px 13px rgba(123,47,247,0.75));
+  transform: scaleX(1.01) scaleY(1.01);
+}
+
+.s-login .login-submit-btn:active,
+.s-login.login-submit-btn:active {
+  transform: scaleX(0.99) scaleY(0.99);
+}
+
+.s-login .login-hr,
+.s-login.login-hr {
+  stroke: rgba(120,150,255,0.25);
+  stroke-width: 1;
+}
+
+.s-login .login-lock-small,
+.s-login.login-lock-small {
+  font-size: 11px;
+  opacity: 0.6;
+}
+
+.s-login .login-exclusive-text,
+.s-login.login-exclusive-text {
+  color: #6c7aa0;
+  font-size: 11.5px;
+}
+
+.s-login .login-footer-text,
+.s-login.login-footer-text {
+  color: #5a6690;
+  font-size: 11px;
+}
+
+.s-login .login-version-text,
+.s-login.login-version-text {
+  color: #4fa3ff;
+  font-size: 10.5px;
+}
+
+/* ===== [UNMAPPED] reglas de nodos internos de JavaFX (no existen en HTML); revisar a mano ===== 
+.login-checkbox .box {
+  -fx-background-color: rgba(20,28,58,0.75);
+  -fx-border-color: rgba(120,150,255,0.4);
+  -fx-border-radius: 4;
+  -fx-background-radius: 4;
+}
+
+.login-checkbox:selected .mark {
+  -fx-background-color: #4fa3ff;
+}
+*/

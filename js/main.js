@@ -1,0 +1,1 @@
+SIGAL.router.start();

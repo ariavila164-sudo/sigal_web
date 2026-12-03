@@ -1,0 +1,319 @@
+.c-styles_login .icon-user {
+  mask: url("data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20viewBox=%270%200%20512%20512%27%3E%3Cpath%20d=%27M256%20288c79.5%200%20144-64.5%20144-144S335.5%200%20256%200%20112%2064.5%20112%20144s64.5%20144%20144%20144zm128%2032h-8.5c-36%2017-76%2027-119.5%2027s-83.5-10-119.5-27H128C57.3%20320%200%20377.3%200%20448v16c0%2026.5%2021.5%2048%2048%2048h416c26.5%200%2048-21.5%2048-48v-16c0-70.7-57.3-128-128-128z%27/%3E%3C/svg%3E") center / contain no-repeat;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20viewBox=%270%200%20512%20512%27%3E%3Cpath%20d=%27M256%20288c79.5%200%20144-64.5%20144-144S335.5%200%20256%200%20112%2064.5%20112%20144s64.5%20144%20144%20144zm128%2032h-8.5c-36%2017-76%2027-119.5%2027s-83.5-10-119.5-27H128C57.3%20320%200%20377.3%200%20448v16c0%2026.5%2021.5%2048%2048%2048h416c26.5%200%2048-21.5%2048-48v-16c0-70.7-57.3-128-128-128z%27/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+.c-styles_login .icon-lock {
+  mask: url("data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20viewBox=%270%200%20448%20512%27%3E%3Cpath%20d=%27M400%20224h-24v-72C376%2068.2%20307.8%200%20224%200S72%2068.2%2072%20152v72H48c-26.5%200-48%2021.5-48%2048v192c0%2026.5%2021.5%2048%2048%2048h352c26.5%200%2048-21.5%2048-48V272c0-26.5-21.5-48-48-48zM224%20400c-22.1%200-40-17.9-40-40s17.9-40%2040-40%2040%2017.9%2040%2040-17.9%2040-40%2040zm104-176H120v-72c0-57.3%2046.7-104%20104-104s104%2046.7%20104%20104v72z%27/%3E%3C/svg%3E") center / contain no-repeat;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20viewBox=%270%200%20448%20512%27%3E%3Cpath%20d=%27M400%20224h-24v-72C376%2068.2%20307.8%200%20224%200S72%2068.2%2072%20152v72H48c-26.5%200-48%2021.5-48%2048v192c0%2026.5%2021.5%2048%2048%2048h352c26.5%200%2048-21.5%2048-48V272c0-26.5-21.5-48-48-48zM224%20400c-22.1%200-40-17.9-40-40s17.9-40%2040-40%2040%2017.9%2040%2040-17.9%2040-40%2040zm104-176H120v-72c0-57.3%2046.7-104%20104-104s104%2046.7%20104%20104v72z%27/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+.c-styles_login .icon-eye {
+  mask: url("data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20viewBox=%270.000548789%2064%20575.999%20384%27%3E%3Cpath%20d=%27M572.52%20241.4C518.29%20135.59%20410.93%2064%20288%2064S57.68%20135.64%203.48%20241.41a32.35%2032.35%200%200%200%200%2029.19C57.71%20376.41%20165.07%20448%20288%20448s230.32-71.64%20284.52-177.41a32.35%2032.35%200%200%200%200-29.19zM288%20400a144%20144%200%201%201%20144-144%20144.17%20144.17%200%200%201-144%20144zm0-240a95.31%2095.31%200%200%200-25.31%203.79%2047.85%2047.85%200%200%201-66.9%2066.9A95.78%2095.78%200%201%200%20288%20160z%27/%3E%3C/svg%3E") center / contain no-repeat;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20viewBox=%270.000548789%2064%20575.999%20384%27%3E%3Cpath%20d=%27M572.52%20241.4C518.29%20135.59%20410.93%2064%20288%2064S57.68%20135.64%203.48%20241.41a32.35%2032.35%200%200%200%200%2029.19C57.71%20376.41%20165.07%20448%20288%20448s230.32-71.64%20284.52-177.41a32.35%2032.35%200%200%200%200-29.19zM288%20400a144%20144%200%201%201%20144-144%20144.17%20144.17%200%200%201-144%20144zm0-240a95.31%2095.31%200%200%200-25.31%203.79%2047.85%2047.85%200%200%201-66.9%2066.9A95.78%2095.78%200%201%200%20288%20160z%27/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+.c-styles_login .icon-building {
+  mask: url("data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20viewBox=%270%2032%20480%20448%27%3E%3Cpath%20d=%27M436.5%2032h-393C19.5%2032%200%2051.5%200%2075.5v385C0%20460.5%2019.5%20480%2043.5%20480h393c24%200%2043.5-19.5%2043.5-43.5v-385C480%2051.5%20460.5%2032%20436.5%2032zM192%20432h-96v-64h96zm0-128h-96v-64h96zm0-128h-96V112h96zm128%20256h-96v-64h96zm0-128h-96v-64h96zm0-128h-96V112h96zm128%20256h-96v-64h96zm0-128h-96v-64h96zm0-128h-96V112h96z%27/%3E%3C/svg%3E") center / contain no-repeat;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20viewBox=%270%2032%20480%20448%27%3E%3Cpath%20d=%27M436.5%2032h-393C19.5%2032%200%2051.5%200%2075.5v385C0%20460.5%2019.5%20480%2043.5%20480h393c24%200%2043.5-19.5%2043.5-43.5v-385C480%2051.5%20460.5%2032%20436.5%2032zM192%20432h-96v-64h96zm0-128h-96v-64h96zm0-128h-96V112h96zm128%20256h-96v-64h96zm0-128h-96v-64h96zm0-128h-96V112h96zm128%20256h-96v-64h96zm0-128h-96v-64h96zm0-128h-96V112h96z%27/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+.c-styles_login .icon-eye-slash-line {
+  stroke: #93a0c4;
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+.c-styles_login .icon-tiny {
+  min-width: 11px;
+  min-height: 11px;
+  max-width: 11px;
+  max-height: 11px;
+}
+
+.c-styles_login .icon-sm {
+  min-width: 16px;
+  min-height: 16px;
+  max-width: 16px;
+  max-height: 16px;
+}
+
+.c-styles_login .icon-md {
+  min-width: 20px;
+  min-height: 20px;
+  max-width: 20px;
+  max-height: 20px;
+}
+
+.c-styles_login .icon-lg {
+  min-width: 28px;
+  min-height: 28px;
+  max-width: 28px;
+  max-height: 28px;
+}
+
+.c-styles_login .icon-muted {
+  background: #93a0c4;
+}
+
+.c-styles_login .icon-white {
+  background: white;
+}
+
+.c-styles_login .icon-accent {
+  background: #4fa3ff;
+}
+
+.c-styles_login .login-root {
+  background: radial-gradient(#101a3d, #050814);
+  font-family: "Segoe UI", "Century Gothic", sans-serif, "Segoe UI", system-ui, sans-serif;
+}
+
+.c-styles_login .login-card {
+  background: #070c22;
+  border-radius: 26px;
+  border-style: solid;
+  border-color: rgba(130,180,255,0.60);
+  border-width: 1.6px;
+  box-shadow: 0px 22px 55px 9.625px rgba(0,0,0,0.65);
+}
+
+.c-styles_login .login-left {
+  background: #0a1330;
+  background-image: url("../assets/campus_login.jpg");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  border-radius: 26px 0 0 26px;
+}
+
+.c-styles_login .login-left-overlay {
+  background: linear-gradient(to bottom, rgba(6,14,45,0.80) 0%, rgba(8,10,35,0.72) 45%, rgba(5,8,28,0.90) 100%);
+  border-radius: 26px 0 0 26px;
+}
+
+.c-styles_login .login-tagline {
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+  box-shadow: 0px 2px 6px 1.2px rgba(0,0,0,0.6);
+}
+
+.c-styles_login .login-divider {
+  background: linear-gradient(to right, #4fc3ff 0%, #a259ff 100%);
+  border-radius: 4px;
+}
+
+.c-styles_login .login-info-chip {
+  background: rgba(10,18,45,0.72);
+  border-radius: 14px;
+  border-style: solid;
+  border-color: rgba(120,150,255,0.25);
+  border-width: 1px;
+  padding: 14px 18px 14px 14px;
+}
+
+.c-styles_login .login-info-icon-box {
+  background: #2f6bff;
+  border-radius: 50%;
+  min-width: 42px;
+  min-height: 42px;
+  max-width: 42px;
+  max-height: 42px;
+}
+
+.c-styles_login .login-info-icon {
+  font-size: 18px;
+}
+
+.c-styles_login .login-info-text {
+  color: #dbe2f5;
+  font-size: 12.5px;
+}
+
+.c-styles_login .login-utng-brand {
+  color: #4fa3ff;
+  font-size: 20px;
+  font-weight: bold;
+  font-style: italic;
+}
+
+.c-styles_login .login-utng-sep {
+  background: rgba(150,170,220,0.35);
+}
+
+.c-styles_login .login-utng-text {
+  color: #c7cfe8;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.c-styles_login .login-right {
+  background: #0b1330;
+  border-radius: 0 26px 26px 0;
+}
+
+.c-styles_login .login-avatar-box {
+  background: rgba(80,130,255,0.15);
+  border-radius: 50%;
+  border-style: solid;
+  border-color: #4fa3ff;
+  border-width: 1.6px;
+  min-width: 62px;
+  min-height: 62px;
+  max-width: 62px;
+  max-height: 62px;
+  box-shadow: 0px 0px 16px 2.4px rgba(79,163,255,0.45);
+}
+
+.c-styles_login .login-avatar-icon {
+  font-size: 24px;
+}
+
+.c-styles_login .login-title {
+  color: white;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.c-styles_login .login-subtitle {
+  color: #93a0c4;
+  font-size: 13.5px;
+}
+
+.c-styles_login .field-label {
+  color: #e4e9f7;
+  font-size: 13.5px;
+  font-weight: bold;
+}
+
+.c-styles_login .input-box {
+  background: rgba(15,22,50,0.85);
+  border-radius: 12px;
+  border-style: solid;
+  border-color: rgba(120,150,255,0.30);
+  border-width: 1px;
+  padding: 4px 16px 4px 16px;
+  min-height: 52px;
+  box-shadow: inset 0px 2px 8px 0.8px rgba(0,0,0,0.35);
+}
+
+.c-styles_login .input-box:hover {
+  border-style: solid;
+  border-color: rgba(120,170,255,0.60);
+  border-width: 1px;
+}
+
+.c-styles_login .input-box-focused {
+  border-style: solid;
+  border-color: #4fa3ff;
+  border-width: 1px;
+  box-shadow: 0px 0px 16px 2.4px rgba(79,163,255,0.45);
+}
+
+.c-styles_login .input-icon {
+  font-size: 15px;
+  opacity: 0.85;
+}
+
+.c-styles_login .input-field {
+  background: transparent;
+  color: #eef1fb;
+  font-size: 13.5px;
+  padding: 10px 0 10px 0;
+}
+
+.c-styles_login .input-field::placeholder {
+  color: #6c7aa0;
+  opacity: 1;
+}
+
+.c-styles_login .input-field:focus-within {
+  background: transparent;
+}
+
+.c-styles_login .input-eye-btn {
+  background: transparent;
+  color: #8fa0c9;
+  font-size: 15px;
+  padding: 4px;
+  cursor: pointer;
+}
+
+.c-styles_login .input-eye-btn:hover {
+  color: #6fd3ff;
+}
+
+.c-styles_login .login-checkbox {
+  color: #c7cfe8;
+  font-size: 12.5px;
+}
+
+.c-styles_login .login-checkbox .box {
+  background: rgba(20,28,58,0.75);
+  border-radius: 4px;
+  border-style: solid;
+  border-color: rgba(120,150,255,0.4);
+  border-width: 1px;
+}
+
+.c-styles_login .login-checkbox.selected .mark {
+  background: #4fa3ff;
+}
+
+.c-styles_login .login-forgot-link {
+  border-style: solid;
+  border-color: transparent;
+  border-width: 1px;
+  color: #6fb8ff;
+  font-size: 12.5px;
+}
+
+.c-styles_login .login-forgot-link:hover {
+  color: #a0d4ff;
+}
+
+.c-styles_login .login-submit-btn {
+  background: linear-gradient(to right, #2f6bff 0%, #7b2ff7 100%);
+  border-radius: 12px;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0px 8px 24px 4.2px rgba(90,60,240,0.55);
+}
+
+.c-styles_login .login-submit-btn:hover {
+  background: linear-gradient(to right, #4380ff 0%, #9046ff 100%);
+  transform: scale(1.01, 1.01);
+  box-shadow: 0px 6px 26px 4.55px rgba(123,47,247,0.75);
+}
+
+.c-styles_login .login-submit-btn:active {
+  transform: scale(0.99, 0.99);
+}
+
+.c-styles_login .login-hr {
+  stroke: rgba(120,150,255,0.25);
+  stroke-width: 1;
+}
+
+.c-styles_login .login-lock-small {
+  font-size: 11px;
+  opacity: 0.6;
+}
+
+.c-styles_login .login-exclusive-text {
+  color: #6c7aa0;
+  font-size: 11.5px;
+}
+
+.c-styles_login .login-footer-text {
+  color: #5a6690;
+  font-size: 11px;
+}
+
+.c-styles_login .login-version-text {
+  color: #4fa3ff;
+  font-size: 10.5px;
+}

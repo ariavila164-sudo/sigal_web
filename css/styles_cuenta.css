@@ -1,0 +1,263 @@
+.c-styles_cuenta,
+.c-styles_cuenta .menu-root {
+  background: #060b22;
+  font-family: "Segoe UI", "Century Gothic", sans-serif, "Segoe UI", system-ui, sans-serif;
+}
+
+.c-styles_cuenta .menu-content-bg {
+  background: #060b22;
+}
+
+.c-styles_cuenta .scroll-pane,
+.c-styles_cuenta .scroll-pane .viewport,
+.c-styles_cuenta .scroll-pane > .viewport {
+  background: transparent;
+}
+
+.c-styles_cuenta .panel-icon-box-blue {
+  background: rgba(79,195,255,0.14);
+  border-radius: 9px;
+  min-width: 34px;
+  min-height: 34px;
+  max-width: 34px;
+  max-height: 34px;
+}
+
+.c-styles_cuenta .icon-stroke-blue {
+  fill: transparent;
+  stroke: #4fc3ff;
+  stroke-width: 1.4;
+}
+
+.c-styles_cuenta .cuenta-titulo {
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.c-styles_cuenta .cuenta-subtitulo {
+  color: rgba(255,255,255,0.75);
+  font-size: 12px;
+}
+
+.c-styles_cuenta .cuenta-banner {
+  background: linear-gradient(to right, #1f3a8f, #4f7fd6, #4fc3ff);
+  border-radius: 16px;
+  padding: 0 24px 0 24px;
+  min-height: 92px;
+  height: 92px;
+}
+
+.c-styles_cuenta .cuenta-identidad-card {
+  background: rgba(15,22,50,0.92);
+  border-radius: 16px;
+  border-style: solid;
+  border-color: rgba(79,195,255,0.30);
+  border-width: 1px;
+  padding: 16px 22px 16px 22px;
+  transform: translate(0, -30px);
+  box-shadow: 0px 6px 18px 1.8px rgba(0,0,0,0.45);
+}
+
+.c-styles_cuenta .cuenta-identidad-nombre {
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+.c-styles_cuenta .panel-icon-box-purple {
+  background: rgba(168,85,247,0.16);
+  border-radius: 9px;
+  min-width: 30px;
+  min-height: 30px;
+  max-width: 30px;
+  max-height: 30px;
+}
+
+.c-styles_cuenta .icon-stroke-purple {
+  fill: transparent;
+  stroke: #c586ff;
+  stroke-width: 1.4;
+}
+
+.c-styles_cuenta .panel-card-compact {
+  background: rgba(15,22,50,0.75);
+  border-radius: 14px;
+  border-style: solid;
+  border-color: rgba(79,195,255,0.14);
+  border-width: 1px;
+  padding: 18px 20px 18px 20px;
+}
+
+.c-styles_cuenta .panel-card-compact-sm {
+  background: rgba(15,22,50,0.75);
+  border-radius: 14px;
+  border-style: solid;
+  border-color: rgba(79,195,255,0.14);
+  border-width: 1px;
+  padding: 12px 16px 12px 16px;
+}
+
+.c-styles_cuenta .panel-glow-blue {
+  border-style: solid;
+  border-color: rgba(79,195,255,0.55);
+  border-width: 1px;
+  box-shadow: 0px 0px 22px 2.75px rgba(79,195,255,0.35);
+}
+
+.c-styles_cuenta .panel-glow-purple {
+  border-style: solid;
+  border-color: rgba(168,85,247,0.55);
+  border-width: 1px;
+  box-shadow: 0px 0px 22px 2.75px rgba(168,85,247,0.35);
+}
+
+.c-styles_cuenta .panel-title {
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.c-styles_cuenta .panel-subtitle-small {
+  color: #7c8bb5;
+  font-size: 10.5px;
+}
+
+.c-styles_cuenta .cuenta-avatar-circle {
+  background: linear-gradient(to bottom right, #4f7fd6, #4fc3ff);
+  border-radius: 50%;
+  border-style: solid;
+  border-color: rgba(255,255,255,0.5);
+  border-width: 2px;
+  min-width: 64px;
+  min-height: 64px;
+  max-width: 64px;
+  max-height: 64px;
+  box-shadow: 0px 0px 16px 2.4px rgba(79,195,255,0.55);
+}
+
+.c-styles_cuenta .cuenta-avatar-iniciales {
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.c-styles_cuenta .cuenta-rol-badge {
+  background: rgba(120,150,255,0.16);
+  border-radius: 20px;
+  color: #8fb3ff;
+  font-size: 10.5px;
+  font-weight: bold;
+  padding: 4px 12px 4px 12px;
+}
+
+.c-styles_cuenta .cuenta-nombre-completo {
+  color: #e6eefc;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+.c-styles_cuenta .cuenta-correo {
+  color: #7c8bb5;
+  font-size: 11.5px;
+}
+
+.c-styles_cuenta .field-label {
+  color: #9db4d1;
+  font-size: 10.5px;
+  font-weight: bold;
+}
+
+.c-styles_cuenta .field-input {
+  background: #0d1526;
+  border-radius: 7px;
+  border-style: solid;
+  border-color: rgba(79,195,255,0.20);
+  border-width: 1px;
+  color: #e6eefc;
+  font-size: 11.5px;
+  padding: 8px 10px 8px 10px;
+}
+
+.c-styles_cuenta .field-input::placeholder {
+  color: #57708f;
+  opacity: 1;
+}
+
+.c-styles_cuenta .field-input:focus-within {
+  border-style: solid;
+  border-color: #4fc3ff;
+  border-width: 1px;
+}
+
+.c-styles_cuenta .field-input-sm {
+  background: #0d1526;
+  border-radius: 6px;
+  border-style: solid;
+  border-color: rgba(79,195,255,0.20);
+  border-width: 1px;
+  color: #e6eefc;
+  font-size: 10.5px;
+  padding: 5px 8px 5px 8px;
+}
+
+.c-styles_cuenta .field-input-sm::placeholder {
+  color: #57708f;
+  opacity: 1;
+}
+
+.c-styles_cuenta .field-input-sm:focus-within {
+  border-style: solid;
+  border-color: #4fc3ff;
+  border-width: 1px;
+}
+
+.c-styles_cuenta .field-hint {
+  color: #5a6690;
+  font-size: 10px;
+  font-style: italic;
+}
+
+.c-styles_cuenta .btn-primary-compact {
+  background: linear-gradient(to right, #1f6fd6, #4fc3ff);
+  border-radius: 7px;
+  color: white;
+  font-size: 11.5px;
+  font-weight: bold;
+  padding: 8px 18px 8px 18px;
+  cursor: pointer;
+}
+
+.c-styles_cuenta .btn-primary-compact:hover {
+  background: linear-gradient(to right, #2a7ee6, #66cdff);
+}
+
+.c-styles_cuenta .btn-secondary-compact {
+  background: transparent;
+  border-radius: 7px;
+  border-style: solid;
+  border-color: rgba(157,180,209,0.35);
+  border-width: 1px;
+  color: #9db4d1;
+  font-size: 11.5px;
+  padding: 8px 18px 8px 18px;
+  cursor: pointer;
+}
+
+.c-styles_cuenta .btn-secondary-compact:hover {
+  background: rgba(157,180,209,0.08);
+}
+
+.c-styles_cuenta .btn-danger-compact {
+  background: linear-gradient(to right, #d63b3b, #ff6b6b);
+  border-radius: 7px;
+  color: white;
+  font-size: 11.5px;
+  font-weight: bold;
+  padding: 8px 18px 8px 18px;
+  cursor: pointer;
+}
+
+.c-styles_cuenta .btn-danger-compact:hover {
+  background: linear-gradient(to right, #e64d4d, #ff8080);
+}

@@ -1,0 +1,174 @@
+.c-styles_admin .admin-card {
+  background: #0b0f24;
+  border-radius: 22px;
+  border-style: solid;
+  border-color: rgba(79, 195, 255, 0.25);
+  border-width: 1px;
+  font-family: "Segoe UI", "Century Gothic", sans-serif, "Segoe UI", system-ui, sans-serif;
+  box-shadow: 0px 10px 40px 5px rgba(0,0,0,0.6);
+}
+
+.c-styles_admin .admin-icon-box {
+  background: rgba(59, 130, 246, 0.12);
+  border-radius: 50%;
+  border-style: solid;
+  border-color: linear-gradient(to bottom right, #3b82f6, #7c3aed);
+  border-width: 2px;
+  min-width: 76px;
+  min-height: 76px;
+  max-width: 76px;
+  max-height: 76px;
+}
+
+.c-styles_admin .admin-icon-box.fx-hbox {
+  justify-content: center;
+  align-items: center;
+}
+
+.c-styles_admin .admin-icon-box.fx-vbox {
+  justify-content: center;
+  align-items: center;
+}
+
+.c-styles_admin .admin-icon-box.fx-stack {
+  justify-items: center;
+  align-items: center;
+}
+
+.c-styles_admin .admin-icon-box.fx-labeled {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.c-styles_admin .admin-title {
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.c-styles_admin .admin-subtitle {
+  color: rgba(255,255,255,0.55);
+  font-size: 13px;
+}
+
+.c-styles_admin .field-label {
+  color: rgba(255,255,255,0.85);
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.c-styles_admin .input-box {
+  background: rgba(255,255,255,0.03);
+  border-radius: 12px;
+  border-style: solid;
+  border-color: rgba(255,255,255,0.15);
+  border-width: 1px;
+  padding: 6px 16px 6px 16px;
+  min-height: 52px;
+}
+
+.c-styles_admin .input-box:focus-within-within {
+  border-style: solid;
+  border-color: #3b82f6;
+  border-width: 1px;
+}
+
+.c-styles_admin .input-icon {
+  font-size: 14px;
+  opacity: 0.85;
+}
+
+.c-styles_admin .input-field {
+  background: transparent;
+  color: white;
+  font-size: 14px;
+  padding: 8px 0 8px 0;
+}
+
+.c-styles_admin .input-field::placeholder {
+  color: rgba(255,255,255,0.35);
+  opacity: 1;
+}
+
+.c-styles_admin .input-field:focus-within {
+  background: transparent;
+}
+
+.c-styles_admin .input-eye-btn {
+  background: transparent;
+  padding: 4px;
+  cursor: pointer;
+}
+
+.c-styles_admin .icon-eye {
+  background: rgba(255,255,255,0.6);
+  mask: url("data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20viewBox=%271%204.5%2022%2015%27%3E%3Cpath%20d=%27M12%204.5C7%204.5%202.7%207.6%201%2012c1.7%204.4%206%207.5%2011%207.5s9.3-3.1%2011-7.5C21.3%207.6%2017%204.5%2012%204.5zM12%2017a5%205%200%20110-10%205%205%200%20010%2010z%27/%3E%3C/svg%3E") center / contain no-repeat;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20viewBox=%271%204.5%2022%2015%27%3E%3Cpath%20d=%27M12%204.5C7%204.5%202.7%207.6%201%2012c1.7%204.4%206%207.5%2011%207.5s9.3-3.1%2011-7.5C21.3%207.6%2017%204.5%2012%204.5zM12%2017a5%205%200%20110-10%205%205%200%20010%2010z%27/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+.c-styles_admin .icon-eye-slash-line {
+  stroke: rgba(255,255,255,0.7);
+  stroke-width: 1.4;
+}
+
+.c-styles_admin .icon-lock {
+  background: rgba(255,255,255,0.85);
+  mask: url("data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20viewBox=%274%201%2016%2020%27%3E%3Cpath%20d=%27M6%2010V7a6%206%200%201112%200v3h1a1%201%200%20011%201v9a1%201%200%2001-1%201H5a1%201%200%2001-1-1v-9a1%201%200%20011-1h1zm2%200h8V7a4%204%200%2000-8%200v3z%27/%3E%3C/svg%3E") center / contain no-repeat;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20viewBox=%274%201%2016%2020%27%3E%3Cpath%20d=%27M6%2010V7a6%206%200%201112%200v3h1a1%201%200%20011%201v9a1%201%200%2001-1%201H5a1%201%200%2001-1-1v-9a1%201%200%20011-1h1zm2%200h8V7a4%204%200%2000-8%200v3z%27/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+.c-styles_admin .icon-sm {
+  min-width: 16px;
+  min-height: 16px;
+  max-width: 16px;
+  max-height: 16px;
+}
+
+.c-styles_admin .icon-md {
+  min-width: 30px;
+  min-height: 30px;
+  max-width: 30px;
+  max-height: 30px;
+}
+
+.c-styles_admin .icon-muted {
+  opacity: 0.75;
+}
+
+.c-styles_admin .admin-btn-primary {
+  background: linear-gradient(to right, #2563eb, #7c3aed);
+  border-radius: 12px;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0px 6px 22px 2.75px rgba(99,102,241,0.55);
+}
+
+.c-styles_admin .admin-btn-primary:hover {
+  background: linear-gradient(to right, #3b82f6, #8b5cf6);
+}
+
+.c-styles_admin .admin-btn-primary:active {
+  background: linear-gradient(to right, #1d4ed8, #6d28d9);
+}
+
+.c-styles_admin .admin-btn-secondary {
+  background: rgba(255,255,255,0.04);
+  border-radius: 12px;
+  border-style: solid;
+  border-color: rgba(255,255,255,0.18);
+  border-width: 1px;
+  color: rgba(255,255,255,0.85);
+  font-size: 14.5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.c-styles_admin .admin-btn-secondary:hover {
+  background: rgba(255,255,255,0.09);
+  border-style: solid;
+  border-color: rgba(255,255,255,0.32);
+  border-width: 1px;
+}
